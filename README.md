@@ -1,2 +1,104 @@
-# klang-updates
-Updates for the Klang music player (APK only, no source code)
+# Klang – Musik aus Jellyfin auf Handy, Tablet und Fire TV
+
+Klang spielt die Musik vom eigenen Jellyfin-Server und zeigt, wie gut sie wirklich klingt
+(Format, Bit, kHz und die ganze Kette von der Datei bis zum Lautsprecher).
+
+**➡ [Klang herunterladen (neueste Version)](https://github.com/compso-stack/klang-updates/releases/latest/download/klang.apk)**
+
+---
+
+## 1. Auf Handy oder Tablet installieren
+
+1. Den Link oben **auf dem Handy/Tablet** antippen. Die Datei `klang.apk` wird heruntergeladen.
+2. Unten erscheint „Download abgeschlossen“ → **Öffnen** antippen
+   (oder in der App *Dateien* › *Downloads* › `klang.apk`).
+3. Android fragt: *„Aus Sicherheitsgründen ist die Installation unbekannter Apps … nicht erlaubt“*
+   → **Einstellungen** → Schalter **„Dieser Quelle vertrauen“** (bzw. „Aus dieser Quelle zulassen“) einschalten → zurück.
+4. **Installieren** antippen. Falls Google Play Protect warnt: **Trotzdem installieren**
+   (Klang ist nicht im Play Store, deshalb kennt Google die App nicht).
+5. Klang öffnen. Benachrichtigungen **erlauben** – sonst fehlen die Wiedergabe-Knöpfe auf dem Sperrbildschirm.
+
+> Samsung: Schritt 3 heißt dort *Einstellungen › Apps › ⋮ › Besonderer Zugriff › Unbekannte Apps installieren*
+> – dort den Browser (z. B. Chrome oder Samsung Internet) erlauben.
+
+## 2. Anmelden
+
+1. **Server-Adresse** eintragen: die Adresse des Jellyfin-Servers (dieselbe wie in der Jellyfin-App,
+   z. B. `http://<Server>:8096`).
+2. Am einfachsten mit **Quick Connect**: Klang zeigt einen 6-stelligen Code.
+   In einer anderen Jellyfin-App oder im Browser, in der man schon angemeldet ist:
+   **Profil › Quick Connect** → Code eingeben → **Autorisieren**.
+3. Oder mit **Benutzer + Passwort** anmelden.
+
+Beim ersten Start lädt Klang die ganze Bibliothek (über 50.000 Titel, ca. 30 Sekunden). Danach geht es sofort.
+
+## 3. Updates
+
+Klang sucht selbst nach Updates (auch über **Einstellungen › Nach Update suchen**).
+Ein Update wird nur installiert, wenn gerade nichts spielt. Android fragt dabei einmal **„Installieren?“**
+– und beim allerersten Update, ob Klang Apps installieren darf: **erlauben**.
+
+## 4. Bedienung kurz
+
+- **Start**: zuletzt gehört, zuletzt hinzugefügt. **Mein Mix** und ähnliche Lieder (AudioMuse) unter **Playlists**.
+- **Titel / Alben / Interpreten / Genres / Ordner / Playlists / Übersicht**: oben wischen oder antippen.
+- Lied antippen = abspielen. **Lange drücken** = Menü (Warteschlange, Favorit, Playlist, ähnliche Lieder).
+- 🎤 oben = Suche. Unten die Wiedergabeleiste antippen = großer Player mit Signalweg, Warteschlange, Liedtext und ähnlichen Liedern.
+- **Einstellungen** (Zahnrad): Anzeigegröße, Lautstärke angleichen, USB-DAC, AudioMuse, Updates.
+
+---
+
+## 5. Über einen DAC an den Verstärker
+
+So kommt die Musik **digital und unverändert** vom Handy/Tablet zum Verstärker – besser als Bluetooth
+(Bluetooth komprimiert immer neu) und besser als der Kopfhörer-Ausgang.
+
+### Was man braucht
+
+| Verstärker hat … | Das kaufen | Kabel zum Verstärker |
+|---|---|---|
+| **Optisch** (Toslink) oder **Koax** digital (z. B. Sony STR-DN1000) | **USB-C → Optisch/Koax-Wandler** („USB DAC mit S/PDIF-Ausgang“, z. B. von Fiio, Topping, Douk/Nobsound; ca. 20–60 €) | Toslink- oder Cinch-Digitalkabel (Koax) |
+| nur **analoge** Eingänge (Cinch, AUX) | **USB-C-DAC mit Line-Ausgang** (z. B. Fiio, Topping, Apple USB-C-Kopfhöreradapter) | Klinke → 2× Cinch |
+
+Wichtig: der Wandler muss **„USB Audio Class 2“ / „treiberlos“ / „Android kompatibel“** sein.
+Bei optisch/Koax macht der Verstärker die Wandlung – dann zählt nur, dass das Signal sauber ankommt.
+Der STR-DN1000 nimmt über optisch/Koax bis **96 kHz** an.
+
+### Anschließen
+
+1. **Zuerst den Verstärker leise drehen!**
+2. Wandler/DAC per USB-C ans Handy/Tablet, Kabel in den digitalen Eingang des Verstärkers
+   (beim Sony z. B. „OPTICAL“ oder „COAXIAL“ – am Verstärker diesen Eingang wählen).
+3. Klang öffnen → **Einstellungen › USB-DAC → Verstärker**: Schalter **an** (ist er von Anfang an).
+   Darunter steht der erkannte DAC, z. B. *„Aktiv: USB Audio · 44,1–192 kHz · bis 24 bit · bit-perfekt möglich“*.
+4. Abspielen. Im großen Player zeigt der **Signalweg** bei „Ausgang“, ob es bit-perfekt ankommt.
+
+### Was Klang dann macht
+
+- Die Musik geht **nur an den DAC**, auch wenn gleichzeitig ein Bluetooth-Lautsprecher verbunden ist.
+- **Android 14 und neuer:** **bit-perfekt** – jedes Lied geht in seiner eigenen Abtastrate
+  (44,1 kHz bleibt 44,1 kHz) an den DAC, Android rechnet und mischt nichts.
+  Andere Töne (Benachrichtigungen, Tastentöne) sind dann **stumm**, solange Klang spielt.
+- **Android 13 und älter** (z. B. das Galaxy Tab A mit Android 8.1): der Ton geht an den DAC,
+  aber Android rechnet vorher auf seine feste Rate um (meist 48 kHz). Klingt trotzdem gut – nur nicht bit-perfekt.
+- **Lautstärke angleichen** ist mit DAC automatisch aus (sie würde das Signal verändern).
+
+### Lautstärke
+
+- **Am Verstärker regeln.** Bei bit-perfekt gibt Android die volle Lautstärke weiter –
+  der Lautstärkeregler am Handy wirkt dann evtl. nicht. Deshalb Schritt 1: Verstärker vorher leise.
+- Ohne bit-perfekt (älteres Android): Handy-Lautstärke auf **Maximum**, sonst wird das digitale Signal leiser gerechnet.
+
+### Fire TV
+
+Der Fire TV hängt per HDMI schon am Verstärker – ein DAC bringt dort nichts.
+Fire TV gibt Stereo immer als 16 bit / 48 kHz aus (bit-perfekt geht da nicht). Am Verstärker „Pure Direct“ nutzen.
+
+### Wenn es nicht klappt
+
+- *„Kein USB-DAC angeschlossen“*: anderes USB-C-Kabel/Adapter probieren; manche Wandler brauchen ein
+  USB-C-auf-USB-C-Kabel mit Daten (reine Ladekabel gehen nicht).
+- Kein Ton am Verstärker: richtigen Eingang gewählt? Leuchtet das optische Kabel rot am Ende?
+- *„USB-DAC kann 192 kHz nicht bit-perfekt“*: die Datei hat eine Rate, die der DAC nicht kann –
+  Android rechnet um, es spielt trotzdem.
+- Knackser beim Liedwechsel mit verschiedener Rate (44,1 ↔ 48 kHz) sind normal: der DAC schaltet um.
