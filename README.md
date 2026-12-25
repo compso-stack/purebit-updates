@@ -1,9 +1,9 @@
-# Klang – Musik aus Jellyfin auf Handy, Tablet und Fire TV
+# Purebit – Musik aus Jellyfin auf Handy, Tablet und Fire TV
 
-Klang spielt die Musik vom eigenen Jellyfin-Server und zeigt, wie gut sie wirklich klingt
+Purebit (früher „Klang“) spielt die Musik vom eigenen Jellyfin-Server und zeigt, wie gut sie wirklich klingt
 (Format, Bit, kHz und die ganze Kette von der Datei bis zum Lautsprecher).
 
-**➡ [Klang herunterladen (neueste Version)](https://github.com/compso-stack/klang-updates/releases/latest/download/klang.apk)**
+**➡ [Purebit herunterladen (neueste Version)](https://github.com/compso-stack/purebit-updates/releases/latest/download/purebit.apk)**
 
 Installieren: [Handy/Tablet](#1-auf-handy-oder-tablet-installieren) · [Fire TV](#2-auf-dem-fire-tv-installieren) · [Datenschutz](DATENSCHUTZ.md)
 
@@ -11,14 +11,14 @@ Installieren: [Handy/Tablet](#1-auf-handy-oder-tablet-installieren) · [Fire TV]
 
 ## 1. Auf Handy oder Tablet installieren
 
-1. Den Link oben **auf dem Handy/Tablet** antippen. Die Datei `klang.apk` wird heruntergeladen.
+1. Den Link oben **auf dem Handy/Tablet** antippen. Die Datei `purebit.apk` wird heruntergeladen.
 2. Unten erscheint „Download abgeschlossen“ → **Öffnen** antippen
-   (oder in der App *Dateien* › *Downloads* › `klang.apk`).
+   (oder in der App *Dateien* › *Downloads* › `purebit.apk`).
 3. Android fragt: *„Aus Sicherheitsgründen ist die Installation unbekannter Apps … nicht erlaubt“*
    → **Einstellungen** → Schalter **„Dieser Quelle vertrauen“** (bzw. „Aus dieser Quelle zulassen“) einschalten → zurück.
 4. **Installieren** antippen. Falls Google Play Protect warnt: **Trotzdem installieren**
-   (Klang ist nicht im Play Store, deshalb kennt Google die App nicht).
-5. Klang öffnen. Benachrichtigungen **erlauben** – sonst fehlen die Wiedergabe-Knöpfe auf dem Sperrbildschirm.
+   (Purebit ist nicht im Play Store, deshalb kennt Google die App nicht).
+5. Purebit öffnen. Benachrichtigungen **erlauben** – sonst fehlen die Wiedergabe-Knöpfe auf dem Sperrbildschirm.
 
 > Samsung: Schritt 3 heißt dort *Einstellungen › Apps › ⋮ › Besonderer Zugriff › Unbekannte Apps installieren*
 > – dort den Browser (z. B. Chrome oder Samsung Internet) erlauben.
@@ -26,7 +26,7 @@ Installieren: [Handy/Tablet](#1-auf-handy-oder-tablet-installieren) · [Fire TV]
 ## 2. Auf dem Fire TV installieren
 
 Getestet mit dem **Fire TV Stick 4K Max**; andere Fire-TV-Geräte gehen genauso.
-Einmal ca. 10 Minuten – danach aktualisiert sich Klang selbst.
+Einmal ca. 10 Minuten – danach aktualisiert sich Purebit selbst.
 
 ### 2.1 Die App „Downloader“ holen
 
@@ -41,53 +41,56 @@ Einmal ca. 10 Minuten – danach aktualisiert sich Klang selbst.
    und **7-mal schnell die Mitte-Taste** drücken, bis *„Du bist jetzt Entwickler“* erscheint. Einmal **Zurück**.
 4. **Entwickleroptionen** → **Apps unbekannter Herkunft installieren** → **Downloader** auf **AN**.
 
-### 2.3 Klang herunterladen und installieren
+### 2.3 Purebit herunterladen und installieren
 
 1. **Downloader** öffnen. Fragt er nach Zugriff auf Dateien/Medien: **Zulassen**. Hinweise mit **OK** wegklicken.
 2. Ins Adressfeld (bei „Home“) genau das eintippen:
 
-   `github.com/compso-stack/klang-updates/releases/latest/download/klang.apk`
+   `github.com/compso-stack/purebit-updates/releases/latest/download/purebit.apk`
 
    → **Los** (Go). Die Datei wird geladen (ca. 2 MB).
-3. Es erscheint die Installation von **Klang** → **Installieren** → danach **Fertig** (nicht „Öffnen“).
+3. Es erscheint die Installation von **Purebit** → **Installieren** → danach **Fertig** (nicht „Öffnen“).
 4. Downloader fragt, ob die Datei gelöscht werden soll → **Löschen** → noch einmal **Löschen**.
-5. Damit Klang sich später **selbst aktualisieren** kann: **Einstellungen › Mein Fire TV › Entwickleroptionen ›
-   Apps unbekannter Herkunft installieren** → **Klang** auf **AN**.
+5. Damit Purebit sich später **selbst aktualisieren** kann: **Einstellungen › Mein Fire TV › Entwickleroptionen ›
+   Apps unbekannter Herkunft installieren** → **Purebit** auf **AN**.
 
-### 2.4 Klang auf die Startseite legen
+### 2.4 Purebit auf die Startseite legen
 
 1. Auf der Startseite **Apps** (Symbol mit den drei Quadraten) öffnen.
-2. **Klang** markieren → **Menü-Taste** (☰) → **Verschieben** → ganz nach vorne → Mitte-Taste.
-   Jetzt liegt Klang in der Leiste auf der Startseite.
+2. **Purebit** markieren → **Menü-Taste** (☰) → **Verschieben** → ganz nach vorne → Mitte-Taste.
+   Jetzt liegt Purebit in der Leiste auf der Startseite.
 
 ### 2.5 Bedienen mit der Fernbedienung
 
 - **Steuerkreuz** = bewegen, **Mitte** = auswählen/abspielen, **Zurück** = eine Ebene zurück
-  (Klang merkt sich dabei, wo man in der Liste war).
+  (Purebit merkt sich dabei, wo man in der Liste war).
 - **Mitte lang drücken** auf einem Lied = Menü (Warteschlange, Favorit, ähnliche Lieder …).
-- **Mikrofon-Taste gedrückt halten** und sprechen (z. B. „Madonna“) → Klang sucht sofort.
-- **Play/Pause, ⏪ ⏩** auf der Fernbedienung steuern die Musik, auch wenn Klang nicht im Vordergrund ist.
+- **Mikrofon-Taste gedrückt halten** und sprechen (z. B. „Madonna“) → Purebit sucht sofort.
+- **Play/Pause, ⏪ ⏩** auf der Fernbedienung steuern die Musik, auch wenn Purebit nicht im Vordergrund ist.
 - Anmelden am besten mit **Quick Connect** (siehe unten) – dann muss man kein Passwort eintippen.
 
-> Nach einem Update öffnet sich Klang von selbst wieder, wenn es das darf. Am Fire TV geht diese Erlaubnis
-> („über anderen Apps einblenden“) nur per Computer; ohne sie startet man Klang nach dem Update einfach selbst.
+> Nach einem Update öffnet sich Purebit von selbst wieder, wenn es das darf. Am Fire TV geht diese Erlaubnis
+> („über anderen Apps einblenden“) nur per Computer; ohne sie startet man Purebit nach dem Update einfach selbst.
 
 ## 3. Anmelden
 
 1. **Server-Adresse** eintragen: die Adresse des Jellyfin-Servers (dieselbe wie in der Jellyfin-App,
    z. B. `http://<Server>:8096`).
-2. Am einfachsten mit **Quick Connect**: Klang zeigt einen 6-stelligen Code.
+2. Am einfachsten mit **Quick Connect**: Purebit zeigt einen 6-stelligen Code.
    In einer anderen Jellyfin-App oder im Browser, in der man schon angemeldet ist:
    **Profil › Quick Connect** → Code eingeben → **Autorisieren**.
 3. Oder mit **Benutzer + Passwort** anmelden.
 
-Beim ersten Start lädt Klang die ganze Bibliothek (über 50.000 Titel, ca. 30 Sekunden). Danach geht es sofort.
+Beim ersten Start lädt Purebit die ganze Bibliothek (über 50.000 Titel, ca. 30 Sekunden). Danach geht es sofort.
 
 ## 4. Updates
 
-Klang sucht selbst nach Updates (auch über **Einstellungen › Nach Update suchen**).
+> Wer noch **Klang** (bis Version 0.9) hat: das Update auf **Purebit** kommt ganz normal über die Update-Funktion –
+> Einstellungen, Anmeldung und Position bleiben erhalten. Nichts neu installieren.
+
+Purebit sucht selbst nach Updates (auch über **Einstellungen › Nach Update suchen**).
 Ein Update wird nur installiert, wenn gerade nichts spielt. Android fragt dabei einmal **„Installieren?“**
-– und beim allerersten Update, ob Klang Apps installieren darf: **erlauben**.
+– und beim allerersten Update, ob Purebit Apps installieren darf: **erlauben**.
 
 ## 5. Bedienung kurz
 
@@ -120,16 +123,16 @@ Der STR-DN1000 nimmt über optisch/Koax bis **96 kHz** an.
 1. **Zuerst den Verstärker leise drehen!**
 2. Wandler/DAC per USB-C ans Handy/Tablet, Kabel in den digitalen Eingang des Verstärkers
    (beim Sony z. B. „OPTICAL“ oder „COAXIAL“ – am Verstärker diesen Eingang wählen).
-3. Klang öffnen → **Einstellungen › USB-DAC → Verstärker**: Schalter **an** (ist er von Anfang an).
+3. Purebit öffnen → **Einstellungen › USB-DAC → Verstärker**: Schalter **an** (ist er von Anfang an).
    Darunter steht der erkannte DAC, z. B. *„Aktiv: USB Audio · 44,1–192 kHz · bis 24 bit · bit-perfekt möglich“*.
 4. Abspielen. Im großen Player zeigt der **Signalweg** bei „Ausgang“, ob es bit-perfekt ankommt.
 
-### Was Klang dann macht
+### Was Purebit dann macht
 
 - Die Musik geht **nur an den DAC**, auch wenn gleichzeitig ein Bluetooth-Lautsprecher verbunden ist.
 - **Android 14 und neuer:** **bit-perfekt** – jedes Lied geht in seiner eigenen Abtastrate
   (44,1 kHz bleibt 44,1 kHz) an den DAC, Android rechnet und mischt nichts.
-  Andere Töne (Benachrichtigungen, Tastentöne) sind dann **stumm**, solange Klang spielt.
+  Andere Töne (Benachrichtigungen, Tastentöne) sind dann **stumm**, solange Purebit spielt.
 - **Android 13 und älter** (z. B. das Galaxy Tab A mit Android 8.1): der Ton geht an den DAC,
   aber Android rechnet vorher auf seine feste Rate um (meist 48 kHz). Klingt trotzdem gut – nur nicht bit-perfekt.
 - **Lautstärke angleichen** ist mit DAC automatisch aus (sie würde das Signal verändern).
