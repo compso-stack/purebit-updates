@@ -1,4 +1,4 @@
-# Datenschutzerklärung für die App „Klang“
+# Datenschutzerklärung für die App „Purebit“
 
 Stand: 25. Dezember 2026
 
@@ -13,15 +13,15 @@ Einen Datenschutzbeauftragten gibt es nicht; er ist für diese App nicht vorgesc
 
 ## 2. Das Wichtigste in Kürze
 
-- Klang ist ein Musik-Player für den **eigenen Jellyfin-Server**. Die App spricht nur mit dem Server,
+- Purebit ist ein Musik-Player für den **eigenen Jellyfin-Server**. Die App spricht nur mit dem Server,
   den du selbst einträgst, und – für Updates – mit GitHub.
 - Es gibt **kein Konto bei uns**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und
   **keine Absturzberichte**, die an uns gehen. Wir (der Entwickler) bekommen keine Daten von dir.
-- Alles, was Klang speichert, liegt **auf deinem Gerät** oder auf **deinem Jellyfin-Server**.
+- Alles, was Purebit speichert, liegt **auf deinem Gerät** oder auf **deinem Jellyfin-Server**.
 
 ## 3. Daten auf deinem Gerät
 
-Klang speichert in seinem privaten App-Speicher:
+Purebit speichert in seinem privaten App-Speicher:
 
 - die **Server-Adresse**, den **Benutzernamen** und einen **Zugangsschlüssel** (Token) von Jellyfin –
   das Passwort selbst wird **nicht** gespeichert;
@@ -34,35 +34,35 @@ Klang speichert in seinem privaten App-Speicher:
 - eine Zwischenspeicherung der Musikbibliothek (Titel, Interpreten, Alben, Format), damit die App schnell startet.
 
 Diese Daten verlassen das Gerät nicht (außer an deinen eigenen Server, siehe Ziffer 4).
-**Abmelden** in Klang löscht den Zugangsschlüssel (Server-Adresse und Benutzername bleiben fürs nächste Anmelden stehen); **Deinstallieren** löscht alles.
+**Abmelden** in Purebit löscht den Zugangsschlüssel (Server-Adresse und Benutzername bleiben fürs nächste Anmelden stehen); **Deinstallieren** löscht alles.
 
 ## 4. Dein Jellyfin-Server
 
-Klang verbindet sich nur mit dem Jellyfin-Server, dessen Adresse du einträgst. Dabei werden übertragen:
+Purebit verbindet sich nur mit dem Jellyfin-Server, dessen Adresse du einträgst. Dabei werden übertragen:
 
 - bei der Anmeldung Benutzername und Passwort (oder ein Quick-Connect-Code);
 - Abrufe der Bibliothek, Cover, Liedtexte und Playlists;
 - das Abspielen selbst (die Musik wird vom Server gestreamt);
 - **was du gerade hörst** (Wiedergabe-Meldungen) – dadurch erscheinen die Lieder auf dem Server unter
   „Zuletzt gehört“ und als gespielt;
-- Favoriten und Änderungen an Playlists, wenn du sie in Klang setzt;
+- Favoriten und Änderungen an Playlists, wenn du sie in Purebit setzt;
 - Gerätename/-typ, App-Name und -Version sowie die Geräte-ID.
 
 Für diesen Server ist **dessen Betreiber** verantwortlich (bei einem eigenen Server also du selbst bzw.
-die Person, die ihn betreibt). Der Entwickler von Klang hat darauf keinen Zugriff.
+die Person, die ihn betreibt). Der Entwickler von Purebit hat darauf keinen Zugriff.
 
 ## 5. AudioMuse (optional)
 
-Ist in den Einstellungen ein AudioMuse-Server eingetragen, fragt Klang dort nach **ähnlichen Liedern**
+Ist in den Einstellungen ein AudioMuse-Server eingetragen, fragt Purebit dort nach **ähnlichen Liedern**
 und **Mixen**. Übertragen werden dabei nur die Kennungen der Lieder (Jellyfin-IDs) und der eingetragene Schlüssel.
 Auch AudioMuse läuft auf einem selbst betriebenen Server; ohne Eintrag wird er nicht benutzt.
 
 ## 6. Updates über GitHub
 
-Klang prüft gelegentlich (beim Öffnen, höchstens alle paar Stunden, und wenn du „Nach Update suchen“ tippst),
+Purebit prüft gelegentlich (beim Öffnen, höchstens alle paar Stunden, und wenn du „Nach Update suchen“ tippst),
 ob es eine neue Version gibt, und lädt sie bei Bedarf herunter. Dazu ruft die App zwei Dateien ab:
-`version.json` und `klang.apk` aus dem öffentlichen Projekt
-[github.com/compso-stack/klang-updates](https://github.com/compso-stack/klang-updates).
+`version.json` und `purebit.apk` aus dem öffentlichen Projekt
+[github.com/compso-stack/purebit-updates](https://github.com/compso-stack/purebit-updates).
 
 Dabei sieht GitHub – wie bei jedem Aufruf einer Webseite – deine **IP-Adresse**, die Uhrzeit und technische
 Angaben zur Anfrage. Es werden keine weiteren Daten von dir mitgeschickt.
@@ -74,7 +74,7 @@ Datenschutz bei GitHub: https://docs.github.com/de/site-policy/privacy-policies/
 Rechtsgrundlage ist unser berechtigtes Interesse, die App aktuell und sicher zu halten
 (Art. 6 Abs. 1 lit. f DSGVO).
 
-Wenn du Klang selbst über den Download-Link holst, gilt für diesen Abruf dasselbe.
+Wenn du Purebit selbst über den Download-Link holst, gilt für diesen Abruf dasselbe.
 
 ## 7. Berechtigungen der App
 
@@ -83,12 +83,12 @@ Wenn du Klang selbst über den Download-Link holst, gilt für diesen Abruf dasse
 | Internet | Verbindung zu deinem Jellyfin-/AudioMuse-Server und zu GitHub (Updates) |
 | Benachrichtigungen | Wiedergabe-Knöpfe in der Benachrichtigung und auf dem Sperrbildschirm |
 | Vordergrund-Dienst (Medienwiedergabe), Wach bleiben | Musik spielt weiter, wenn der Bildschirm aus ist oder du eine andere App nutzt |
-| Apps installieren | Klang kann seine eigenen Updates installieren – nur nach deiner Bestätigung |
-| Über anderen Apps einblenden | nur, damit sich Klang nach einem eigenen Update wieder öffnet |
+| Apps installieren | Purebit kann seine eigenen Updates installieren – nur nach deiner Bestätigung |
+| Über anderen Apps einblenden | nur, damit sich Purebit nach einem eigenen Update wieder öffnet |
 
-Klang nutzt **kein Mikrofon**, **keinen Standort**, **keine Kontakte**, **keine Kamera** und liest
+Purebit nutzt **kein Mikrofon**, **keinen Standort**, **keine Kontakte**, **keine Kamera** und liest
 **keine Dateien** auf deinem Gerät. Die Sprachsuche auf dem Fire TV ist eine Funktion des Fire TV selbst
-(Amazon Alexa); Klang bekommt davon nur den erkannten Text.
+(Amazon Alexa); Purebit bekommt davon nur den erkannten Text.
 
 ## 8. Deine Rechte
 
