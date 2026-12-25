@@ -5,6 +5,8 @@ Klang spielt die Musik vom eigenen Jellyfin-Server und zeigt, wie gut sie wirkli
 
 **➡ [Klang herunterladen (neueste Version)](https://github.com/compso-stack/klang-updates/releases/latest/download/klang.apk)**
 
+Installieren: [Handy/Tablet](#1-auf-handy-oder-tablet-installieren) · [Fire TV](#2-auf-dem-fire-tv-installieren) · [Datenschutz](DATENSCHUTZ.md)
+
 ---
 
 ## 1. Auf Handy oder Tablet installieren
@@ -21,7 +23,56 @@ Klang spielt die Musik vom eigenen Jellyfin-Server und zeigt, wie gut sie wirkli
 > Samsung: Schritt 3 heißt dort *Einstellungen › Apps › ⋮ › Besonderer Zugriff › Unbekannte Apps installieren*
 > – dort den Browser (z. B. Chrome oder Samsung Internet) erlauben.
 
-## 2. Anmelden
+## 2. Auf dem Fire TV installieren
+
+Getestet mit dem **Fire TV Stick 4K Max**; andere Fire-TV-Geräte gehen genauso.
+Einmal ca. 10 Minuten – danach aktualisiert sich Klang selbst.
+
+### 2.1 Die App „Downloader“ holen
+
+1. Auf der Startseite **Suchen** (Lupe) → **Downloader** eintippen (orangefarbenes Symbol, von *AFTVnews*).
+2. **Herunterladen** bzw. **Laden** → warten, bis „Öffnen“ erscheint. Noch **nicht** öffnen.
+
+### 2.2 Installation aus „unbekannten Quellen“ erlauben
+
+1. **Einstellungen** (Zahnrad ganz rechts) → **Mein Fire TV**.
+2. Steht dort schon **Entwickleroptionen**, weiter mit Schritt 4.
+3. Sonst: **Info** öffnen, die oberste Zeile (Name des Geräts, z. B. *Fire TV Stick 4K Max*) markieren
+   und **7-mal schnell die Mitte-Taste** drücken, bis *„Du bist jetzt Entwickler“* erscheint. Einmal **Zurück**.
+4. **Entwickleroptionen** → **Apps unbekannter Herkunft installieren** → **Downloader** auf **AN**.
+
+### 2.3 Klang herunterladen und installieren
+
+1. **Downloader** öffnen. Fragt er nach Zugriff auf Dateien/Medien: **Zulassen**. Hinweise mit **OK** wegklicken.
+2. Ins Adressfeld (bei „Home“) genau das eintippen:
+
+   `github.com/compso-stack/klang-updates/releases/latest/download/klang.apk`
+
+   → **Los** (Go). Die Datei wird geladen (ca. 2 MB).
+3. Es erscheint die Installation von **Klang** → **Installieren** → danach **Fertig** (nicht „Öffnen“).
+4. Downloader fragt, ob die Datei gelöscht werden soll → **Löschen** → noch einmal **Löschen**.
+5. Damit Klang sich später **selbst aktualisieren** kann: **Einstellungen › Mein Fire TV › Entwickleroptionen ›
+   Apps unbekannter Herkunft installieren** → **Klang** auf **AN**.
+
+### 2.4 Klang auf die Startseite legen
+
+1. Auf der Startseite **Apps** (Symbol mit den drei Quadraten) öffnen.
+2. **Klang** markieren → **Menü-Taste** (☰) → **Verschieben** → ganz nach vorne → Mitte-Taste.
+   Jetzt liegt Klang in der Leiste auf der Startseite.
+
+### 2.5 Bedienen mit der Fernbedienung
+
+- **Steuerkreuz** = bewegen, **Mitte** = auswählen/abspielen, **Zurück** = eine Ebene zurück
+  (Klang merkt sich dabei, wo man in der Liste war).
+- **Mitte lang drücken** auf einem Lied = Menü (Warteschlange, Favorit, ähnliche Lieder …).
+- **Mikrofon-Taste gedrückt halten** und sprechen (z. B. „Madonna“) → Klang sucht sofort.
+- **Play/Pause, ⏪ ⏩** auf der Fernbedienung steuern die Musik, auch wenn Klang nicht im Vordergrund ist.
+- Anmelden am besten mit **Quick Connect** (siehe unten) – dann muss man kein Passwort eintippen.
+
+> Nach einem Update öffnet sich Klang von selbst wieder, wenn es das darf. Am Fire TV geht diese Erlaubnis
+> („über anderen Apps einblenden“) nur per Computer; ohne sie startet man Klang nach dem Update einfach selbst.
+
+## 3. Anmelden
 
 1. **Server-Adresse** eintragen: die Adresse des Jellyfin-Servers (dieselbe wie in der Jellyfin-App,
    z. B. `http://<Server>:8096`).
@@ -32,13 +83,13 @@ Klang spielt die Musik vom eigenen Jellyfin-Server und zeigt, wie gut sie wirkli
 
 Beim ersten Start lädt Klang die ganze Bibliothek (über 50.000 Titel, ca. 30 Sekunden). Danach geht es sofort.
 
-## 3. Updates
+## 4. Updates
 
 Klang sucht selbst nach Updates (auch über **Einstellungen › Nach Update suchen**).
 Ein Update wird nur installiert, wenn gerade nichts spielt. Android fragt dabei einmal **„Installieren?“**
 – und beim allerersten Update, ob Klang Apps installieren darf: **erlauben**.
 
-## 4. Bedienung kurz
+## 5. Bedienung kurz
 
 - **Start**: zuletzt gehört, zuletzt hinzugefügt. **Mein Mix** und ähnliche Lieder (AudioMuse) unter **Playlists**.
 - **Titel / Alben / Interpreten / Genres / Ordner / Playlists / Übersicht**: oben wischen oder antippen.
@@ -48,7 +99,7 @@ Ein Update wird nur installiert, wenn gerade nichts spielt. Android fragt dabei 
 
 ---
 
-## 5. Über einen DAC an den Verstärker
+## 6. Über einen DAC an den Verstärker
 
 So kommt die Musik **digital und unverändert** vom Handy/Tablet zum Verstärker – besser als Bluetooth
 (Bluetooth komprimiert immer neu) und besser als der Kopfhörer-Ausgang.
@@ -102,3 +153,7 @@ Fire TV gibt Stereo immer als 16 bit / 48 kHz aus (bit-perfekt geht da nicht). A
 - *„USB-DAC kann 192 kHz nicht bit-perfekt“*: die Datei hat eine Rate, die der DAC nicht kann –
   Android rechnet um, es spielt trotzdem.
 - Knackser beim Liedwechsel mit verschiedener Rate (44,1 ↔ 48 kHz) sind normal: der DAC schaltet um.
+
+---
+
+[Datenschutzerklärung](DATENSCHUTZ.md)
