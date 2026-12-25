@@ -25,7 +25,7 @@ Purebit speichert in seinem privaten App-Speicher:
 
 - die **Server-Adresse**, den **Benutzernamen** und einen **Zugangsschlüssel** (Token) von Jellyfin –
   das Passwort selbst wird **nicht** gespeichert;
-- optional die Adresse und den Schlüssel eines **AudioMuse**-Servers (Ziffer 5);
+- nur bei „Direkt verbinden“: Adresse und Schlüssel eines **AudioMuse**-Servers (Ziffer 5);
 - eine zufällige **Geräte-ID**, damit der Jellyfin-Server das Gerät wiedererkennt;
 - Einstellungen und Ansicht: gewählter Reiter, Sortierung, Filter, letzte Suche, geöffneter Ordner,
   Anzeigegröße, USB-DAC- und Lautstärke-Einstellungen;
@@ -53,9 +53,12 @@ die Person, die ihn betreibt). Der Entwickler von Purebit hat darauf keinen Zugr
 
 ## 5. AudioMuse (optional)
 
-Ist in den Einstellungen ein AudioMuse-Server eingetragen, fragt Purebit dort nach **ähnlichen Liedern**
-und **Mixen**. Übertragen werden dabei nur die Kennungen der Lieder (Jellyfin-IDs) und der eingetragene Schlüssel.
-Auch AudioMuse läuft auf einem selbst betriebenen Server; ohne Eintrag wird er nicht benutzt.
+Ist auf dem Jellyfin-Server das Plugin **„AudioMuse AI“** installiert, fragt Purebit darüber nach **ähnlichen Liedern**
+und **Mixen** – mit der normalen Jellyfin-Anmeldung. Übertragen werden dabei die Kennungen der Lieder (Jellyfin-IDs)
+und für „Mein Mix“ der Jellyfin-Benutzer. Der Jellyfin-Server reicht die Anfrage an den AudioMuse-Server weiter,
+den der Betreiber des Jellyfin-Servers selbst betreibt.
+Nur wer in den Einstellungen „Direkt verbinden“ einschaltet, spricht mit einem eingetragenen AudioMuse-Server direkt
+(dann mit dessen API-Token, das nur auf dem Gerät gespeichert wird).
 
 ## 6. Updates über GitHub
 
