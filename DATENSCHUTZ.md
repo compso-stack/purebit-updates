@@ -1,0 +1,106 @@
+# Datenschutzerklärung für die App „Klang“
+
+Stand: 25. Dezember 2026
+
+## 1. Verantwortlicher
+
+Anders Pomp
+Brüchkoppel 21
+24576 Hitzhusen, Deutschland
+E-Mail: kipa.info.app@gmail.com
+
+Einen Datenschutzbeauftragten gibt es nicht; er ist für diese App nicht vorgeschrieben.
+
+## 2. Das Wichtigste in Kürze
+
+- Klang ist ein Musik-Player für den **eigenen Jellyfin-Server**. Die App spricht nur mit dem Server,
+  den du selbst einträgst, und – für Updates – mit GitHub.
+- Es gibt **kein Konto bei uns**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und
+  **keine Absturzberichte**, die an uns gehen. Wir (der Entwickler) bekommen keine Daten von dir.
+- Alles, was Klang speichert, liegt **auf deinem Gerät** oder auf **deinem Jellyfin-Server**.
+
+## 3. Daten auf deinem Gerät
+
+Klang speichert in seinem privaten App-Speicher:
+
+- die **Server-Adresse**, den **Benutzernamen** und einen **Zugangsschlüssel** (Token) von Jellyfin –
+  das Passwort selbst wird **nicht** gespeichert;
+- optional die Adresse und den Schlüssel eines **AudioMuse**-Servers (Ziffer 5);
+- eine zufällige **Geräte-ID**, damit der Jellyfin-Server das Gerät wiedererkennt;
+- Einstellungen und Ansicht: gewählter Reiter, Sortierung, Filter, letzte Suche, geöffneter Ordner,
+  Anzeigegröße, USB-DAC- und Lautstärke-Einstellungen;
+- die aktuelle **Warteschlange** (damit die Musik nach einem Neustart weiterlaufen kann);
+- den Zeitpunkt der letzten Update-Prüfung;
+- eine Zwischenspeicherung der Musikbibliothek (Titel, Interpreten, Alben, Format), damit die App schnell startet.
+
+Diese Daten verlassen das Gerät nicht (außer an deinen eigenen Server, siehe Ziffer 4).
+**Abmelden** in Klang löscht den Zugangsschlüssel (Server-Adresse und Benutzername bleiben fürs nächste Anmelden stehen); **Deinstallieren** löscht alles.
+
+## 4. Dein Jellyfin-Server
+
+Klang verbindet sich nur mit dem Jellyfin-Server, dessen Adresse du einträgst. Dabei werden übertragen:
+
+- bei der Anmeldung Benutzername und Passwort (oder ein Quick-Connect-Code);
+- Abrufe der Bibliothek, Cover, Liedtexte und Playlists;
+- das Abspielen selbst (die Musik wird vom Server gestreamt);
+- **was du gerade hörst** (Wiedergabe-Meldungen) – dadurch erscheinen die Lieder auf dem Server unter
+  „Zuletzt gehört“ und als gespielt;
+- Favoriten und Änderungen an Playlists, wenn du sie in Klang setzt;
+- Gerätename/-typ, App-Name und -Version sowie die Geräte-ID.
+
+Für diesen Server ist **dessen Betreiber** verantwortlich (bei einem eigenen Server also du selbst bzw.
+die Person, die ihn betreibt). Der Entwickler von Klang hat darauf keinen Zugriff.
+
+## 5. AudioMuse (optional)
+
+Ist in den Einstellungen ein AudioMuse-Server eingetragen, fragt Klang dort nach **ähnlichen Liedern**
+und **Mixen**. Übertragen werden dabei nur die Kennungen der Lieder (Jellyfin-IDs) und der eingetragene Schlüssel.
+Auch AudioMuse läuft auf einem selbst betriebenen Server; ohne Eintrag wird er nicht benutzt.
+
+## 6. Updates über GitHub
+
+Klang prüft gelegentlich (beim Öffnen, höchstens alle paar Stunden, und wenn du „Nach Update suchen“ tippst),
+ob es eine neue Version gibt, und lädt sie bei Bedarf herunter. Dazu ruft die App zwei Dateien ab:
+`version.json` und `klang.apk` aus dem öffentlichen Projekt
+[github.com/compso-stack/klang-updates](https://github.com/compso-stack/klang-updates).
+
+Dabei sieht GitHub – wie bei jedem Aufruf einer Webseite – deine **IP-Adresse**, die Uhrzeit und technische
+Angaben zur Anfrage. Es werden keine weiteren Daten von dir mitgeschickt.
+
+Anbieter: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (ein Unternehmen von Microsoft).
+Eine Übermittlung in die USA ist möglich; GitHub ist nach dem EU-US Data Privacy Framework zertifiziert.
+Datenschutz bei GitHub: https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement
+
+Rechtsgrundlage ist unser berechtigtes Interesse, die App aktuell und sicher zu halten
+(Art. 6 Abs. 1 lit. f DSGVO).
+
+Wenn du Klang selbst über den Download-Link holst, gilt für diesen Abruf dasselbe.
+
+## 7. Berechtigungen der App
+
+| Berechtigung | Wofür |
+|---|---|
+| Internet | Verbindung zu deinem Jellyfin-/AudioMuse-Server und zu GitHub (Updates) |
+| Benachrichtigungen | Wiedergabe-Knöpfe in der Benachrichtigung und auf dem Sperrbildschirm |
+| Vordergrund-Dienst (Medienwiedergabe), Wach bleiben | Musik spielt weiter, wenn der Bildschirm aus ist oder du eine andere App nutzt |
+| Apps installieren | Klang kann seine eigenen Updates installieren – nur nach deiner Bestätigung |
+| Über anderen Apps einblenden | nur, damit sich Klang nach einem eigenen Update wieder öffnet |
+
+Klang nutzt **kein Mikrofon**, **keinen Standort**, **keine Kontakte**, **keine Kamera** und liest
+**keine Dateien** auf deinem Gerät. Die Sprachsuche auf dem Fire TV ist eine Funktion des Fire TV selbst
+(Amazon Alexa); Klang bekommt davon nur den erkannten Text.
+
+## 8. Deine Rechte
+
+Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17),
+Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21).
+Da wir selbst keine Daten von dir speichern, betrifft das vor allem die Anbieter in Ziffer 4–6.
+Schreib uns gern an die oben genannte E-Mail-Adresse.
+
+Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. beim
+Unabhängigen Landeszentrum für Datenschutz Schleswig-Holstein (ULD), Holstenstraße 98, 24103 Kiel.
+
+## 9. Änderungen
+
+Ändert sich die App so, dass andere Daten verarbeitet werden, passen wir diese Erklärung an.
+Die aktuelle Fassung steht immer hier.
