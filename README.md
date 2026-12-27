@@ -92,12 +92,16 @@ Purebit sucht selbst nach Updates (auch über **Einstellungen › Nach Update su
 Ein Update wird nur installiert, wenn gerade nichts spielt. Android fragt dabei einmal **„Installieren?“**
 – und beim allerersten Update, ob Purebit Apps installieren darf: **erlauben**.
 
+Beim ersten Tippen auf **Installieren** fragt Purebit, ob es sich nach Updates **von selbst wieder öffnen** darf: **Erlauben** → Purebit
+in der Liste suchen und einschalten → zurück. Geht auch später unter **Einstellungen › App**. Ist der Schalter grau: *Einstellungen › Apps › Purebit › ⋮ ›
+Eingeschränkte Einstellungen zulassen*. Ohne die Erlaubnis kommt nach dem Update eine Benachrichtigung zum Antippen.
+
 ## 5. Bedienung kurz
 
 - **Start**: zuletzt gehört, zuletzt hinzugefügt. **Mein Mix** unter **Playlists**, ähnliche Lieder unter **Läuft gerade › Ähnlich** (geht ohne Zusatzprogramm).
 - **Titel / Alben / Interpreten / Genres / Ordner / Playlists / Übersicht**: oben wischen oder antippen.
 - Lied antippen = abspielen. **Lange drücken** = Menü (Warteschlange, Favorit, Playlist, ähnliche Lieder).
-- 🎤 oben = Suche. Unten die Wiedergabeleiste antippen = großer Player mit Signalweg, Warteschlange, Liedtext und ähnlichen Liedern.
+- 🎤 oben = **Sprachsuche**: antippen und Titel, Interpret oder Album sagen. Tippen geht im Suchfeld unter **Titel**, **Alben** usw. Unten die Wiedergabeleiste antippen = großer Player mit Signalweg, Warteschlange, Liedtext und ähnlichen Liedern.
 - **Einstellungen** (Zahnrad): Anzeigegröße, Lautstärke angleichen, USB-DAC, AudioMuse, Updates.
 - **Weitergeben:** Einstellungen › **Purebit teilen** – Link senden oder den QR-Code scannen lassen (auch vom Fernseher).
 
