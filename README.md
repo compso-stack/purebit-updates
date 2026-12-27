@@ -213,8 +213,12 @@ Das Gerät holt sich die **Originaldatei direkt vom Jellyfin-Server**, also verl
 feste Ausgangslautstärke, und höchstens die Abtastrate, die der Verstärker annimmt.
 
 - Das Handy muss im WLAN bleiben, es gibt die nächsten Lieder weiter.
-- Das Gerät muss die Server-Adresse erreichen, mit der Purebit angemeldet ist (z. B. `http://192.168.1.10:8096`).
-  Viele Geräte können kein `https` und keine Adressen aus einem VPN.
+- **Server-Adresse:** Purebit sucht deinen Jellyfin im WLAN und gibt dem Gerät diese Adresse, auch wenn du über ein VPN (z. B. Tailscale) angemeldet bist.
+  Steht der Server **in einem anderen Haus**, reicht dein Handy die Originaldatei unverändert an das Gerät weiter. Das VPN muss dann anbleiben.
+- **Lautstärke-Grenze:** Lauter als „Höchstens …“ unter dem Regler stellt Purebit das Gerät nicht, auch nicht aus Versehen. **Ändern** geht mit einem Tipp darauf.
+- **Yamaha mit MusicCast:** Purebit zeigt die echte Lautstärke in dB und im Signalweg, was der Verstärker am Klang ändert.
+  **Pure Direct** schaltet es erst ein, wenn du die Rückfrage bestätigst. Holst du die Musik zurück, fragt Purebit, ob der vorherige Eingang (z. B. AV5) wieder eingestellt werden soll.
+- Manche Geräte antworten langsam und erscheinen erst nach 10–20 Sekunden in der Liste.
 - *Gerät wird nicht gefunden:* gleiches WLAN? Kein Gast-WLAN? Bei manchen Geräten muss DLNA erst eingeschaltet werden.
 
 ### Wenn es nicht klappt
