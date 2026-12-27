@@ -174,7 +174,13 @@ Der STR-DN1000 nimmt über optisch/Koax bis **96 kHz** an.
 ### Fire TV
 
 Der Fire TV hängt per HDMI schon am Verstärker – ein DAC bringt dort nichts.
-Fire TV gibt Stereo immer als 16 bit / 48 kHz aus (bit-perfekt geht da nicht). Am Verstärker „Pure Direct“ nutzen.
+Normal rechnet Fire TV alle Musik auf 48 kHz um. Ohne Umrechnung geht es mit **Einstellungen › HDMI direkt zum Verstärker**
+(der Schalter erscheint nur, wenn Fire TV und Verstärker das können, geprüft mit dem Fire TV Stick 4K Max):
+
+- Jedes Lied kommt in seiner eigenen Abtastrate an, CD-Musik also mit **16 bit / 44,1 kHz**. 24-bit-Dateien werden auf 16 bit gekürzt.
+- Der Verstärker zeigt **5.1** oder „Multichannel PCM“ an. Die Musik kommt nur vorne links und rechts, die anderen Kanäle bleiben leer.
+- Beim Wechsel der Abtastrate schaltet der Verstärker um, der Liedanfang kann dann kurz fehlen.
+- Überblenden und Lautstärkeangleichung sind dabei aus.
 
 ### Ohne Kabel: Streamer oder Verstärker mit DLNA
 
