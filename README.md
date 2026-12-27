@@ -102,6 +102,7 @@ Eingeschränkte Einstellungen zulassen*. Ohne die Erlaubnis kommt nach dem Updat
 - **Titel / Alben / Interpreten / Genres / Ordner / Playlists / Übersicht**: oben wischen oder antippen.
 - Lied antippen = abspielen. **Lange drücken** = Menü (Warteschlange, Favorit, Playlist, ähnliche Lieder).
 - 🎤 oben = **Sprachsuche**: antippen und Titel, Interpret oder Album sagen. Tippen geht im Suchfeld unter **Titel**, **Alben** usw. Unten die Wiedergabeleiste antippen = großer Player mit Signalweg, Warteschlange, Liedtext und ähnlichen Liedern.
+- **Schnell durch lange Listen:** kurz scrollen, dann erscheint rechts die Buchstabenleiste **A–Z**. Finger darauf halten und ziehen: Purebit springt von Buchstabe zu Buchstabe. Bei Sortierung nach **Qualität** oder **Speicherort** (Knöpfe „↓ …“ oben) gibt es stattdessen einen Griff zum Ziehen.
 - **Einstellungen** (Zahnrad): Anzeigegröße, Lautstärke angleichen, USB-DAC, AudioMuse, Updates.
 - **Weitergeben:** Einstellungen › **Purebit teilen** – Link senden oder den QR-Code scannen lassen (auch vom Fernseher).
 
