@@ -1,6 +1,6 @@
 # Datenschutzerklärung für die App „Purebit“
 
-Stand: 25. Dezember 2026
+Stand: 27. Dezember 2026
 
 ## 1. Verantwortlicher
 
@@ -14,7 +14,7 @@ Einen Datenschutzbeauftragten gibt es nicht; er ist für diese App nicht vorgesc
 ## 2. Das Wichtigste in Kürze
 
 - Purebit ist ein Musik-Player für den **eigenen Jellyfin-Server**. Die App spricht nur mit dem Server,
-  den du selbst einträgst, und – für Updates – mit GitHub.
+  den du selbst einträgst, für Updates mit GitHub und – nur wenn du Lieder prüfen lässt – mit Shazam (Ziffer 6a).
 - Es gibt **kein Konto bei uns**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und
   **keine Absturzberichte**, die an uns gehen. Wir (der Entwickler) bekommen keine Daten von dir.
 - Alles, was Purebit speichert, liegt **auf deinem Gerät** oder auf **deinem Jellyfin-Server**.
@@ -30,6 +30,11 @@ Purebit speichert in seinem privaten App-Speicher:
 - Einstellungen und Ansicht: gewählter Reiter, Sortierung, Filter, letzte Suche, geöffneter Ordner,
   Anzeigegröße, USB-DAC- und Lautstärke-Einstellungen;
 - die aktuelle **Warteschlange** (damit die Musik nach einem Neustart weiterlaufen kann);
+- wenn du sie einrichtest: Adresse, Benutzer und **Passwort deiner Musik-Freigabe** (das Passwort verschlüsselt mit einem
+  Schlüssel, der das Gerät nicht verlässt);
+- nur bei „Klang lernen“: je Lied einen kleinen Zahlenwert, der den Klang beschreibt. Er wird auf dem Gerät berechnet und
+  nur auf deiner eigenen Musik-Freigabe abgelegt, falls du eine eingerichtet hast;
+- die Ergebnisse der Lied-Prüfung und was umbenannt oder aussortiert wurde (zum Zurücknehmen);
 - den Zeitpunkt der letzten Update-Prüfung;
 - eine Zwischenspeicherung der Musikbibliothek (Titel, Interpreten, Alben, Format), damit die App schnell startet.
 
@@ -47,6 +52,9 @@ Purebit verbindet sich nur mit dem Jellyfin-Server, dessen Adresse du einträgst
   „Zuletzt gehört“ und als gespielt;
 - Favoriten und Änderungen an Playlists, wenn du sie in Purebit setzt;
 - Gerätename/-typ, App-Name und -Version sowie die Geräte-ID.
+
+Bei **„Abspielen auf …“** sucht Purebit im WLAN nach Musikgeräten (DLNA). Wählst du eins aus, bekommt es Titel, Interpret, Album,
+Cover und die Adresse des Liedes auf deinem Jellyfin-Server (ohne Zugangsschlüssel) und holt sich die Musik dort selbst.
 
 Für diesen Server ist **dessen Betreiber** verantwortlich (bei einem eigenen Server also du selbst bzw.
 die Person, die ihn betreibt). Der Entwickler von Purebit hat darauf keinen Zugriff.
@@ -79,12 +87,31 @@ Rechtsgrundlage ist unser berechtigtes Interesse, die App aktuell und sicher zu 
 
 Wenn du Purebit selbst über den Download-Link holst, gilt für diesen Abruf dasselbe.
 
+## 6a. Lieder mit Shazam prüfen (nur wenn du es startest)
+
+Startest du „Mit Shazam prüfen“, berechnet Purebit **auf deinem Gerät** aus kurzen Ausschnitten (12 Sekunden) einen
+**Fingerabdruck** und fragt damit bei Shazam nach, welches Lied es ist. Die Musik selbst, Dateinamen und deine
+Bibliothek werden **nicht** übertragen, und das Mikrofon wird nicht benutzt.
+
+Shazam sieht dabei den Fingerabdruck, deine **IP-Adresse**, die Uhrzeit, die eingestellte Zeitzone und Angaben zu
+Android-Version und Gerätemodell. Aus den Fingerabdrücken lässt sich erkennen, welche Lieder geprüft werden.
+Anbieter: Shazam gehört zu Apple (Apple Distribution International Ltd., Hollyhill Industrial Estate, Cork, Irland).
+Datenschutz bei Apple: https://www.apple.com/de/legal/privacy/
+Purebit gehört nicht zu Shazam oder Apple. Rechtsgrundlage ist deine Einwilligung durch das Starten der Prüfung
+(Art. 6 Abs. 1 lit. a DSGVO); mit „Pause“ oder „Abbrechen“ endet sie sofort.
+
+## 6b. Deine Musik-Freigabe (nur wenn du sie einrichtest)
+
+Zum Umbenennen und Aussortieren verbindet sich Purebit direkt mit der Netzwerkfreigabe (SMB), die du einträgst.
+Dort liegt auch die Datei `.purebit-klang.bin` mit den Klangwerten (Ziffer 3). Die Dateien gehen nur zwischen deinem Gerät und dieser Freigabe hin und her.
+
 ## 7. Berechtigungen der App
 
 | Berechtigung | Wofür |
 |---|---|
 | Internet | Verbindung zu deinem Jellyfin-/AudioMuse-Server und zu GitHub (Updates) |
 | Benachrichtigungen | Wiedergabe-Knöpfe in der Benachrichtigung und auf dem Sperrbildschirm |
+| Vordergrund-Dienst (Datenabgleich) | Lied-Prüfung und „Klang lernen“ laufen weiter, wenn der Bildschirm aus ist |
 | Vordergrund-Dienst (Medienwiedergabe), Wach bleiben | Musik spielt weiter, wenn der Bildschirm aus ist oder du eine andere App nutzt |
 | Apps installieren | Purebit kann seine eigenen Updates installieren – nur nach deiner Bestätigung |
 | Über anderen Apps einblenden | nur, damit sich Purebit nach einem eigenen Update wieder öffnet |
