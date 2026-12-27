@@ -118,7 +118,8 @@ Dort liegt auch die Datei `.purebit-klang.bin` mit den Klangwerten (Ziffer 3). D
 
 Purebit nutzt **kein Mikrofon**, **keinen Standort**, **keine Kontakte**, **keine Kamera** und liest
 **keine Dateien** auf deinem Gerät. Die Sprachsuche auf dem Fire TV ist eine Funktion des Fire TV selbst
-(Amazon Alexa); Purebit bekommt davon nur den erkannten Text.
+(Amazon Alexa). Am Handy öffnet 🎤 die Spracherkennung des Geräts (meistens von Google), für die deren Anbieter verantwortlich ist.
+Purebit bekommt in beiden Fällen nur den erkannten Text.
 
 ## 8. Deine Rechte
 
