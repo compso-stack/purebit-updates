@@ -105,6 +105,10 @@ Purebit gehört nicht zu Shazam oder Apple. Rechtsgrundlage ist deine Einwilligu
 Bei „Auf Fire TV installieren“ sucht Purebit in deinem WLAN nach Geräten mit eingeschaltetem ADB-Debugging und schickt seine eigene
 App-Datei direkt an das Gerät, das du antippst. Dafür liegt ein Schlüssel nur auf deinem Handy. Ins Internet geht dabei nichts.
 
+Bei „Abspielen auf …“ mit einem DLNA-Gerät sucht Purebit in deinem WLAN nach dem Gerät und nach deinem Jellyfin-Server. Zugangsdaten werden dabei nicht verschickt.
+Ist der Server nicht in diesem WLAN, reicht dein Handy die Lieder und Cover weiter: nur an das gewählte Gerät, nur solange dort gespielt wird.
+Yamaha-Verstärker fragt Purebit nach Lautstärke, Eingang und Klangeinstellungen. Das bleibt alles in deinem Netz.
+
 Zum Umbenennen und Aussortieren verbindet sich Purebit direkt mit der Netzwerkfreigabe (SMB), die du einträgst.
 Dort liegt auch die Datei `.purebit-klang.bin` mit den Klangwerten (Ziffer 3). Die Dateien gehen nur zwischen deinem Gerät und dieser Freigabe hin und her.
 
