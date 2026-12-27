@@ -28,6 +28,20 @@ Installieren: [Handy/Tablet](#1-auf-handy-oder-tablet-installieren) · [Fire TV]
 Getestet mit dem **Fire TV Stick 4K Max**; andere Fire-TV-Geräte gehen genauso.
 Einmal ca. 10 Minuten – danach aktualisiert sich Purebit selbst.
 
+### Am einfachsten: vom Handy aus
+
+Geht, wenn Purebit schon auf einem Android-Handy oder -Tablet ist (ab Version 0.25). Kein Computer, nichts abtippen.
+
+1. Am Fire TV: **Einstellungen › Mein Fire TV › Info**, oberste Zeile (Name des Geräts) markieren und **7-mal schnell die Mitte-Taste**
+   drücken, bis *„Du bist jetzt Entwickler“* erscheint. Einmal **Zurück**.
+2. **Entwickleroptionen › ADB-Debugging** → **AN**.
+3. Am Handy (im selben WLAN): Purebit › **Einstellungen › Auf Fire TV installieren** → das gefundene Gerät antippen.
+4. Am Fernseher fragt Fire TV, ob es das Debugging zulassen soll: **Immer von diesem Computer zulassen** ankreuzen → **OK**.
+5. Purebit wird übertragen und öffnet sich. Updates und das Wiederöffnen danach sind dann schon erlaubt.
+6. Zum Schluss **ADB-Debugging** wieder **AUS**, das ist sicherer.
+
+Weiter mit 2.4. Ohne Handy geht es so:
+
 ### 2.1 Die App „Downloader“ holen
 
 1. Auf der Startseite **Suchen** (Lupe) → **Downloader** eintippen (orangefarbenes Symbol, von *AFTVnews*).
@@ -70,7 +84,7 @@ Einmal ca. 10 Minuten – danach aktualisiert sich Purebit selbst.
 - Anmelden am besten mit **Quick Connect** (siehe unten) – dann muss man kein Passwort eintippen.
 
 > Nach einem Update öffnet sich Purebit von selbst wieder, wenn es das darf. Am Fire TV geht diese Erlaubnis
-> („über anderen Apps einblenden“) nur per Computer; ohne sie startet man Purebit nach dem Update einfach selbst.
+> („über anderen Apps einblenden“) nur mit **Auf Fire TV installieren** vom Handy oder per Computer; ohne sie startet man Purebit nach dem Update einfach selbst.
 
 ## 3. Anmelden
 
