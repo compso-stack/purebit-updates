@@ -102,6 +102,9 @@ Purebit gehört nicht zu Shazam oder Apple. Rechtsgrundlage ist deine Einwilligu
 
 ## 6b. Deine Musik-Freigabe (nur wenn du sie einrichtest)
 
+Bei „Auf Fire TV installieren“ sucht Purebit in deinem WLAN nach Geräten mit eingeschaltetem ADB-Debugging und schickt seine eigene
+App-Datei direkt an das Gerät, das du antippst. Dafür liegt ein Schlüssel nur auf deinem Handy. Ins Internet geht dabei nichts.
+
 Zum Umbenennen und Aussortieren verbindet sich Purebit direkt mit der Netzwerkfreigabe (SMB), die du einträgst.
 Dort liegt auch die Datei `.purebit-klang.bin` mit den Klangwerten (Ziffer 3). Die Dateien gehen nur zwischen deinem Gerät und dieser Freigabe hin und her.
 
