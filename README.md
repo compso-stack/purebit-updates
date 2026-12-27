@@ -94,13 +94,35 @@ Ein Update wird nur installiert, wenn gerade nichts spielt. Android fragt dabei 
 
 ## 5. Bedienung kurz
 
-- **Start**: zuletzt gehört, zuletzt hinzugefügt. **Mein Mix** und ähnliche Lieder (AudioMuse) unter **Playlists**.
+- **Start**: zuletzt gehört, zuletzt hinzugefügt. **Mein Mix** unter **Playlists**, ähnliche Lieder unter **Läuft gerade › Ähnlich** (geht ohne Zusatzprogramm).
 - **Titel / Alben / Interpreten / Genres / Ordner / Playlists / Übersicht**: oben wischen oder antippen.
 - Lied antippen = abspielen. **Lange drücken** = Menü (Warteschlange, Favorit, Playlist, ähnliche Lieder).
 - 🎤 oben = Suche. Unten die Wiedergabeleiste antippen = großer Player mit Signalweg, Warteschlange, Liedtext und ähnlichen Liedern.
 - **Einstellungen** (Zahnrad): Anzeigegröße, Lautstärke angleichen, USB-DAC, AudioMuse, Updates.
 
 ---
+
+### Ähnliche Lieder nach Klang
+
+Unter **Playlists › Klang lernen** auf **Starten** tippen: Purebit hört von jedem Lied zweimal 12 Sekunden auf dem Gerät an
+und findet danach Lieder, die ähnlich klingen. Vorher und zum Auffüllen nimmt es das gleiche Genre.
+
+- Das geht nur im WLAN und dauert bei großen Bibliotheken lange: rund 2.000 Lieder pro Stunde, je nach Gerät. Pause geht jederzeit.
+- Ab ungefähr 300 gelernten Liedern wird der Klang benutzt. Es wird mit jedem Lied besser.
+- Ist die Musik-Freigabe eingerichtet, liegt das Ergebnis dort als kleine Datei und gilt für alle deine Geräte.
+- Wer das Jellyfin-Plugin „AudioMuse AI“ hat, braucht das nicht. Purebit nimmt dann dessen Analyse.
+
+### Lieder prüfen, umbenennen und aufräumen
+
+- **Prüfen:** Lied oder Album gedrückt halten › **Mit Shazam prüfen**. Die ganze Bibliothek startest du im Reiter **Prüfen**.
+  Shazam erlaubt nur ungefähr 100 Anfragen pro Stunde, eine große Bibliothek dauert also Tage. Pause geht jederzeit.
+- **Freigabe einrichten** (nur zum Ändern nötig): Einstellungen › **Musik-Freigabe (SMB)**, z. B. `192.168.1.10/Musik`,
+  dazu Benutzer und Passwort mit Schreibrecht. Geht mit Unraid, CasaOS, Synology, Windows und jedem Samba.
+- **Umbenennen** ändert Dateiname und Tags. **Rückgängig** steht unter **Erledigt**.
+- **Doppelt** zeigt gleiche Lieder in mehreren Dateien, die beste Qualität zuerst. Die anderen kommen in den Ordner
+  „Purebit aussortiert“ auf der Freigabe. Gelöscht wird nichts, unter **Aussortiert** holst du sie zurück.
+
+Mach vorher eine Sicherung deiner Musik, wenn du viele Lieder auf einmal änderst.
 
 ## 6. Über einen DAC an den Verstärker
 
@@ -148,6 +170,24 @@ Der STR-DN1000 nimmt über optisch/Koax bis **96 kHz** an.
 Der Fire TV hängt per HDMI schon am Verstärker – ein DAC bringt dort nichts.
 Fire TV gibt Stereo immer als 16 bit / 48 kHz aus (bit-perfekt geht da nicht). Am Verstärker „Pure Direct“ nutzen.
 
+### Ohne Kabel: Streamer oder Verstärker mit DLNA
+
+Viele neuere Verstärker, Netzwerk-Lautsprecher und Streamer (z. B. WiiM) können **DLNA/UPnP**. Dann geht es ohne Kabel am Handy:
+
+1. Gerät ins gleiche WLAN bringen und einschalten. Ein Streamer kommt per Optisch oder Koax an den Verstärker.
+2. In Purebit ein Lied abspielen, dann im großen Player auf **Abspielen auf …** › **🔊 Name · DLNA**.
+3. Warteschlange, Lautstärketasten, Sperrbildschirm und Einschlaf-Timer funktionieren wie sonst.
+   Mit **Abspielen auf … › Zurück auf dieses Gerät** spielt wieder das Handy.
+
+Das Gerät holt sich die **Originaldatei direkt vom Jellyfin-Server**, also verlustfrei. Nur was es nicht kann, wandelt der Server um
+(der **Signalweg** zeigt es). Für unveränderten Klang am Streamer: Equalizer und Lautstärkeangleichung aus,
+feste Ausgangslautstärke, und höchstens die Abtastrate, die der Verstärker annimmt.
+
+- Das Handy muss im WLAN bleiben, es gibt die nächsten Lieder weiter.
+- Das Gerät muss die Server-Adresse erreichen, mit der Purebit angemeldet ist (z. B. `http://192.168.1.10:8096`).
+  Viele Geräte können kein `https` und keine Adressen aus einem VPN.
+- *Gerät wird nicht gefunden:* gleiches WLAN? Kein Gast-WLAN? Bei manchen Geräten muss DLNA erst eingeschaltet werden.
+
 ### Wenn es nicht klappt
 
 - *„Kein USB-DAC angeschlossen“*: anderes USB-C-Kabel/Adapter probieren; manche Wandler brauchen ein
@@ -160,3 +200,12 @@ Fire TV gibt Stereo immer als 16 bit / 48 kHz aus (bit-perfekt geht da nicht). A
 ---
 
 [Datenschutzerklärung](DATENSCHUTZ.md)
+
+## 7. Freie Software in Purebit
+
+- [YAMNet](https://github.com/tensorflow/models/tree/master/research/audioset/yamnet) (Google; für Purebit verkleinert), LiteRT, AndroidX Media3,
+  Jetpack Compose, Kotlin, OkHttp und smbj: [Apache-Lizenz 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [Bouncy Castle](https://www.bouncycastle.org/about/license/): MIT-Lizenz
+- [TagLib](https://taglib.org/): [MPL 1.1](https://www.mozilla.org/MPL/1.1/)
+
+Purebit gehört nicht zu Jellyfin, Shazam oder Apple.
