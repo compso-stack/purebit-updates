@@ -48,7 +48,7 @@ Einmal ca. 10 Minuten – danach aktualisiert sich Purebit selbst.
 
    `github.com/compso-stack/purebit-updates/releases/latest/download/purebit.apk`
 
-   → **Los** (Go). Die Datei wird geladen (ca. 2 MB).
+   → **Los** (Go). Die Datei wird geladen (ca. 14 MB).
 3. Es erscheint die Installation von **Purebit** → **Installieren** → danach **Fertig** (nicht „Öffnen“).
 4. Downloader fragt, ob die Datei gelöscht werden soll → **Löschen** → noch einmal **Löschen**.
 5. Damit Purebit sich später **selbst aktualisieren** kann: **Einstellungen › Mein Fire TV › Entwickleroptionen ›
@@ -99,6 +99,7 @@ Ein Update wird nur installiert, wenn gerade nichts spielt. Android fragt dabei 
 - Lied antippen = abspielen. **Lange drücken** = Menü (Warteschlange, Favorit, Playlist, ähnliche Lieder).
 - 🎤 oben = Suche. Unten die Wiedergabeleiste antippen = großer Player mit Signalweg, Warteschlange, Liedtext und ähnlichen Liedern.
 - **Einstellungen** (Zahnrad): Anzeigegröße, Lautstärke angleichen, USB-DAC, AudioMuse, Updates.
+- **Weitergeben:** Einstellungen › **Purebit teilen** – Link senden oder den QR-Code scannen lassen (auch vom Fernseher).
 
 ---
 
@@ -204,7 +205,7 @@ feste Ausgangslautstärke, und höchstens die Abtastrate, die der Verstärker an
 ## 7. Freie Software in Purebit
 
 - [YAMNet](https://github.com/tensorflow/models/tree/master/research/audioset/yamnet) (Google; für Purebit verkleinert), LiteRT, AndroidX Media3,
-  Jetpack Compose, Kotlin, OkHttp und smbj: [Apache-Lizenz 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+  Jetpack Compose, Kotlin, OkHttp, ZXing und smbj: [Apache-Lizenz 2.0](https://www.apache.org/licenses/LICENSE-2.0)
 - [Bouncy Castle](https://www.bouncycastle.org/about/license/): MIT-Lizenz
 - [TagLib](https://taglib.org/): [MPL 1.1](https://www.mozilla.org/MPL/1.1/)
 
