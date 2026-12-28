@@ -81,6 +81,7 @@ Weiter mit 2.4. Ohne Handy geht es so:
 - **Mitte lang drücken** auf einem Lied = Menü (Warteschlange, Favorit, ähnliche Lieder …).
 - **Mikrofon-Taste gedrückt halten** und sprechen (z. B. „Madonna“) → Purebit sucht sofort.
 - **Play/Pause, ⏪ ⏩** auf der Fernbedienung steuern die Musik, auch wenn Purebit nicht im Vordergrund ist.
+- Anderer Server oder Benutzer: Abmelden-Symbol oben rechts › **Server oder Benutzer wechseln**. Mit **Zurück** bleibst du angemeldet.
 - Anmelden am besten mit **Quick Connect** (siehe unten) – dann muss man kein Passwort eintippen.
 
 > Nach einem Update öffnet sich Purebit von selbst wieder, wenn es das darf. Am Fire TV geht diese Erlaubnis
@@ -93,6 +94,8 @@ Weiter mit 2.4. Ohne Handy geht es so:
 2. Am einfachsten mit **Quick Connect**: Purebit zeigt einen 6-stelligen Code.
    In einer anderen Jellyfin-App oder im Browser, in der man schon angemeldet ist:
    **Profil › Quick Connect** → Code eingeben → **Autorisieren**.
+   Der Code bleibt gültig, auch wenn du zum Freigeben kurz in den Browser wechselst.
+   Kommt „antwortet nicht“: Adresse prüfen, und unterwegs das VPN einschalten.
 3. Oder mit **Benutzer + Passwort** anmelden.
 
 Beim ersten Start lädt Purebit die ganze Bibliothek (über 50.000 Titel, ca. 30 Sekunden). Danach geht es sofort.
