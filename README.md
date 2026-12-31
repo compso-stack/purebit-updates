@@ -81,6 +81,9 @@ Weiter mit 2.4. Ohne Handy geht es so:
 - **Mitte lang drücken** auf einem Lied = Menü (Warteschlange, Favorit, ähnliche Lieder …).
 - **Mikrofon-Taste gedrückt halten** und sprechen (z. B. „Madonna“) → Purebit sucht sofort.
 - **Play/Pause, ⏪ ⏩** auf der Fernbedienung steuern die Musik, auch wenn Purebit nicht im Vordergrund ist.
+- Solange Musik läuft, geht der Fire TV nicht schlafen. Nach 3 Minuten ohne Tastendruck erscheint das **Cover des Lieds als Bildschirmschoner**;
+  eine beliebige Taste beendet ihn. Abschalten: **Einstellungen › Cover als Bildschirmschoner**, dann bleibt das normale Bild stehen.
+  Der eigene Bildschirmschoner von Fire TV kommt nur, wenn Purebit nicht im Vordergrund ist; die Musik läuft auch dann weiter.
 - Anderer Server oder Benutzer: Abmelden-Symbol oben rechts › **Server oder Benutzer wechseln**. Mit **Zurück** bleibst du angemeldet.
 - Anmelden am besten mit **Quick Connect** (siehe unten) – dann muss man kein Passwort eintippen.
 
