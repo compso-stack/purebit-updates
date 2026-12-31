@@ -191,6 +191,12 @@ Der STR-DN1000 nimmt über optisch/Koax bis **96 kHz** an.
   der Lautstärkeregler am Handy wirkt dann evtl. nicht. Deshalb Schritt 1: Verstärker vorher leise.
 - Ohne bit-perfekt (älteres Android): Handy-Lautstärke auf **Maximum**, sonst wird das digitale Signal leiser gerechnet.
 
+### Qualität und Pfad beim Blättern
+
+Bleibst du mit der Fernbedienung **1 Sekunde auf einem Lied** stehen, zeigt ein kleines Fenster Qualität, Pfad auf dem Server
+und den Signalweg, den das Lied an diesem Gerät nehmen würde. Beim Weitergehen verschwindet es.
+Am Handy: Lied antippen und **Signalweg** öffnen.
+
 ### Fire TV
 
 Der Fire TV hängt per HDMI schon am Verstärker – ein DAC bringt dort nichts.
@@ -203,6 +209,9 @@ Ausprobieren geht auch ohne Bestätigung, dann zählt die Anzeige am Verstärker
 - Jedes Lied kommt in seiner eigenen Abtastrate an, CD-Musik also mit **16 bit / 44,1 kHz**. 24-bit-Dateien werden auf 16 bit gekürzt.
 - Der Verstärker zeigt **5.1** oder „Multichannel PCM“ an. Die Musik kommt nur vorne links und rechts, die anderen Kanäle bleiben leer.
 - Beim Wechsel der Abtastrate schaltet der Verstärker um, der Liedanfang kann dann kurz fehlen.
+- **HDMI kurz weg** (Verstärker oder Fernseher schaltet um): Purebit wartet und spielt an derselben Stelle weiter,
+  sobald HDMI seit 3 Sekunden wieder da ist. Dauert es länger als eine Minute, bleibt es bei Pause.
+  Bleibt der Player danach hängen, startet ihn Purebit nach einigen Sekunden von selbst neu.
 - Überblenden und Lautstärkeangleichung sind dabei aus.
 
 ### Ohne Kabel: Streamer oder Verstärker mit DLNA
