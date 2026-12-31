@@ -193,8 +193,8 @@ Der STR-DN1000 nimmt über optisch/Koax bis **96 kHz** an.
 
 ### Qualität und Pfad beim Blättern
 
-Bleibst du mit der Fernbedienung **1 Sekunde auf einem Lied** stehen, zeigt ein kleines Fenster Qualität, Pfad auf dem Server
-und den Signalweg, den das Lied an diesem Gerät nehmen würde. Beim Weitergehen verschwindet es.
+Bleibst du mit der Fernbedienung **1 Sekunde auf einem Lied oder Album** stehen, auch auf den Kacheln der Startseite, zeigt ein kleines Fenster Qualität, Pfad auf dem Server
+und den Signalweg, den das Lied an diesem Gerät nehmen würde. Bei Alben stehen dort auch die Anzahl der Titel und alle Formate. Beim Weitergehen verschwindet es.
 Am Handy: Lied antippen und **Signalweg** öffnen.
 
 ### Fire TV
