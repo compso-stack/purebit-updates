@@ -191,6 +191,21 @@ Der STR-DN1000 nimmt über optisch/Koax bis **96 kHz** an.
   der Lautstärkeregler am Handy wirkt dann evtl. nicht. Deshalb Schritt 1: Verstärker vorher leise.
 - Ohne bit-perfekt (älteres Android): Handy-Lautstärke auf **Maximum**, sonst wird das digitale Signal leiser gerechnet.
 
+### Musik nach Klang finden (mit AudioMuse)
+
+Läuft auf deinem Jellyfin-Server das Plugin „AudioMuse AI“, zeigt Purebit zusätzlich:
+
+- **Musik beschreiben** (Start und Playlists): „ruhige Musik zum Einschlafen“, „trauriges Klavier“, „harter Rock zum Sport“.
+  Purebit übersetzt gängige deutsche Wörter selbst ins Englische, denn AudioMuse versteht nur Englisch. Unter dem Titel steht, wonach gesucht wurde.
+  Nach einer normalen Suche unter **Titel** geht es auch mit **✨ Musik suchen, die so klingt**.
+- **Song-Pfad**: ein sanfter Übergang von einem Lied zum anderen. Beim Ziel-Lied das Menü öffnen (gedrückt halten oder ≡) ›
+  **Song-Pfad hierher**. Er beginnt beim laufenden Lied. Anderer Anfang: erst dort **Song-Pfad ab hier** wählen.
+
+**Radio ab diesem Lied** (Lied-Menü oder **Läuft gerade › Ähnlich**) spielt endlos ähnliche Lieder und bleibt nah am ersten Lied.
+Unter **Warteschlange** steht, dass es läuft, dort kannst du es beenden. Das Radio geht auch ohne AudioMuse, dann weniger genau.
+
+Die Listen kannst du mit **Als Playlist speichern** behalten. Hörspiele, Kapitel und sehr kurze Stücke lässt Purebit dabei weg.
+
 ### Qualität und Pfad beim Blättern
 
 Bleibst du mit der Fernbedienung **1 Sekunde auf einem Lied oder Album** stehen, auch auf den Kacheln der Startseite, zeigt ein kleines Fenster Qualität, Pfad auf dem Server
