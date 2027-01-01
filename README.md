@@ -84,7 +84,7 @@ Weiter mit 2.4. Ohne Handy geht es so:
 - **Play/Pause, ⏪ ⏩** auf der Fernbedienung steuern die Musik, auch wenn Purebit nicht im Vordergrund ist.
 - Solange Musik läuft, geht der Fire TV nicht schlafen. Nach 3 Minuten ohne Tastendruck erscheint das **Cover des Lieds als Bildschirmschoner**,
   dazu der Speicherort und, falls vorhanden, der mitlaufende Liedtext (ohne Zeitangaben läuft er gleichmäßig mit);
-  eine beliebige Taste beendet ihn. Abschalten: **Einstellungen › Cover als Bildschirmschoner**, dann bleibt das normale Bild stehen.
+  **Rechts** springt zum nächsten Lied, auch Pause, Lautstärke und Stumm lassen ihn an. Jede andere Taste beendet ihn. Abschalten: **Einstellungen › Cover als Bildschirmschoner**, dann bleibt das normale Bild stehen.
   Der eigene Bildschirmschoner von Fire TV kommt nur, wenn Purebit nicht im Vordergrund ist; die Musik läuft auch dann weiter.
 - Anderer Server oder Benutzer: Abmelden-Symbol oben rechts › **Server oder Benutzer wechseln**. Mit **Zurück** bleibst du angemeldet.
 - Anmelden am besten mit **Quick Connect** (siehe unten) – dann muss man kein Passwort eintippen.
@@ -129,6 +129,19 @@ Eingeschränkte Einstellungen zulassen*. Ohne die Erlaubnis kommt nach dem Updat
 - **Weitergeben:** Einstellungen › **Purebit teilen** – Link senden oder den QR-Code scannen lassen (auch vom Fernseher).
 
 ---
+
+### Ein Gerät vom anderen aus steuern
+
+Läuft Musik z. B. auf dem Fire TV, kannst du sie vom Handy oder Tablet aus steuern (und umgekehrt).
+Beide Geräte müssen mit **demselben Jellyfin-Konto** angemeldet sein und Purebit ab Version 0.35 haben. Sie müssen nicht im selben WLAN sein.
+
+- Auf dem anderen Gerät erscheint unten ein Balken: „*Lied* läuft auf *Gerät*“. **Steuern** antippen.
+- Dann gilt alles für das andere Gerät: Pause, Weiter, Suchleiste, Zufall, Wiederholen, Lautstärke, Warteschlange, Einschlaf-Timer. Auch ein neues Lied antippen spielt dort.
+- **Herz** und **Zu Playlist hinzufügen** gehen für das laufende Lied wie gewohnt; Liedtext und Signalweg siehst du auch.
+- **Hierher holen** = die Musik geht auf diesem Gerät an derselben Stelle weiter. **Nicht mehr steuern** / **Beenden** = sie läuft dort einfach weiter.
+- Andersherum: im großen Player auf das **Cast-Symbol** tippen und ein Gerät wählen, dann spielt die Musik dort weiter.
+- Ältere Purebit-Versionen und andere Jellyfin-Apps gehen auch, aber ohne Warteschlange, Zufall und Wiederholen.
+- Nicht gewünscht? **Einstellungen › Von anderen Geräten steuern lassen** ausschalten. Andere Jellyfin-Benutzer können deine Geräte nicht steuern, außer der Verwalter des Servers.
 
 ### Ähnliche Lieder nach Klang
 
