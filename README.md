@@ -80,6 +80,7 @@ Weiter mit 2.4. Ohne Handy geht es so:
   (Purebit merkt sich dabei, wo man in der Liste war).
 - **Mitte lang drücken** auf einem Lied = Menü (Warteschlange, Favorit, ähnliche Lieder …).
 - **Mikrofon-Taste gedrückt halten** und sprechen (z. B. „Madonna“) → Purebit sucht sofort.
+- **Läuft gerade:** Mit Rechts kommst du von der linken Hälfte immer zuerst zu **Signalweg**, von dort weiter zu Warteschlange, Liedtext und Ähnlich.
 - **Play/Pause, ⏪ ⏩** auf der Fernbedienung steuern die Musik, auch wenn Purebit nicht im Vordergrund ist.
 - Solange Musik läuft, geht der Fire TV nicht schlafen. Nach 3 Minuten ohne Tastendruck erscheint das **Cover des Lieds als Bildschirmschoner**,
   dazu der Speicherort und, falls vorhanden, der mitlaufende Liedtext (ohne Zeitangaben läuft er gleichmäßig mit);
