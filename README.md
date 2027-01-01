@@ -120,7 +120,7 @@ Eingeschränkte Einstellungen zulassen*. Ohne die Erlaubnis kommt nach dem Updat
 
 ## 5. Bedienung kurz
 
-- **Start**: zuletzt gehört, zuletzt hinzugefügt. **Mein Mix** unter **Playlists**, ähnliche Lieder unter **Läuft gerade › Ähnlich** (geht ohne Zusatzprogramm).
+- **Start**: **Dein Mix für heute**, zuletzt gehört, zuletzt hinzugefügt, **Hör-Statistik**. **Mein Mix** unter **Playlists**, ähnliche Lieder unter **Läuft gerade › Ähnlich** (geht ohne Zusatzprogramm).
 - **Titel / Alben / Interpreten / Genres / Ordner / Playlists / Übersicht**: oben wischen oder antippen.
 - Lied antippen = abspielen. **Lange drücken** = Menü (Warteschlange, Favorit, Playlist, ähnliche Lieder).
 - 🎤 oben = **Sprachsuche**: antippen und Titel, Interpret oder Album sagen. Tippen geht im Suchfeld unter **Titel**, **Alben** usw. Unten die Wiedergabeleiste antippen = großer Player mit Signalweg, Warteschlange, Liedtext und ähnlichen Liedern.
@@ -142,6 +142,18 @@ Beide Geräte müssen mit **demselben Jellyfin-Konto** angemeldet sein und Pureb
 - Andersherum: im großen Player auf das **Cast-Symbol** tippen und ein Gerät wählen, dann spielt die Musik dort weiter.
 - Ältere Purebit-Versionen und andere Jellyfin-Apps gehen auch, aber ohne Warteschlange, Zufall und Wiederholen.
 - Nicht gewünscht? **Einstellungen › Von anderen Geräten steuern lassen** ausschalten. Andere Jellyfin-Benutzer können deine Geräte nicht steuern, außer der Verwalter des Servers.
+
+### Dein Mix, deine Statistik und was Purebit lernt
+
+- **Dein Mix für heute** (Start): 50 Lieder aus deinen Hörgewohnheiten, jeden Tag andere. **Liste** zeigt alle, dort kannst du sie als Playlist speichern.
+- **Purebit lernt beim Hören:** In den ersten 30 Sekunden weitergeschaltet = weniger interessant. Über 2 Minuten gehört (bei kurzen Liedern das meiste davon) = interessant.
+  Ein Lied, das du **gesucht** und dann gehört hast, zählt dreifach und bleibt viel länger interessant. Alles andere verblasst langsam über Monate.
+  Einmal weiterschalten zählt nur wenig, schnelles Durchschalten beim Suchen gar nicht. Dein Mix nimmt mehr von dem, was du magst.
+  Mehrmals weitergeschaltete Lieder kommen eine Zeit lang weder im Mix noch im Radio. Die Bibliothek bleibt unverändert.
+- **Hör-Statistik** (Start): Stunden, Lieder und Interpreten für 30 Tage, ein Jahr (mit Rückblick) oder alles. Ganz unten steht, **was Purebit gelernt hat**.
+  Dort kannst du das Lernen ausschalten oder alles vergessen lassen. Es gilt für alle Geräte mit demselben Jellyfin-Konto.
+  Monate und Jahre brauchen das Jellyfin-Plugin **„Playback Reporting“** und ein Administrator-Konto, sonst zeigt Purebit die Abspielzahlen von Jellyfin.
+- **Interpret öffnen:** Foto, Text und ähnliche Interpreten aus deiner Bibliothek, soweit Jellyfin sie kennt. Im Bildschirmschoner des Fire TV wechselt das Foto mit dem Cover.
 
 ### Ähnliche Lieder nach Klang
 
