@@ -1,6 +1,6 @@
 # Datenschutzerklärung für die App „Purebit“
 
-Stand: 27. Dezember 2026
+Stand: 2. Januar 2027
 
 ## 1. Verantwortlicher
 
@@ -35,8 +35,8 @@ Purebit speichert in seinem privaten App-Speicher:
 - nur bei „Klang lernen“: je Lied einen kleinen Zahlenwert, der den Klang beschreibt. Er wird auf dem Gerät berechnet und
   nur auf deiner eigenen Musik-Freigabe abgelegt, falls du eine eingerichtet hast;
 - die Ergebnisse der Lied-Prüfung und was umbenannt oder aussortiert wurde (zum Zurücknehmen);
-- was Purebit beim Hören lernt: Interpret, Titel, Genre und wie oft du ein Lied gehört, gesucht oder weitergeschaltet hast
-  (abschaltbar und löschbar unter **Hör-Statistik**);
+- eine Zwischenkopie dessen, was Purebit beim Hören gelernt hat (das Original liegt in deinem Jellyfin-Konto, siehe Ziffer 4).
+  Beim Abmelden wird sie gelöscht; nur was noch nicht übertragen werden konnte, wartet auf deine nächste Anmeldung;
 - den Zeitpunkt der letzten Update-Prüfung;
 - eine Zwischenspeicherung der Musikbibliothek (Titel, Interpreten, Alben, Format), damit die App schnell startet.
 
@@ -52,7 +52,8 @@ Purebit verbindet sich nur mit dem Jellyfin-Server, dessen Adresse du einträgst
 - das Abspielen selbst (die Musik wird vom Server gestreamt);
 - **was du gerade hörst** (Wiedergabe-Meldungen) – dadurch erscheinen die Lieder auf dem Server unter
   „Zuletzt gehört“ und als gespielt;
-- eine Kopie dessen, was Purebit beim Hören gelernt hat, in deinem Jellyfin-Konto, damit alle deine Geräte sie kennen;
+- **was Purebit beim Hören lernt**: Interpret, Titel, Genre und wie oft du ein Lied gehört, gesucht oder weitergeschaltet hast. Es wird in deinem
+  Jellyfin-Konto gespeichert, damit alle deine Geräte es kennen (abschaltbar und löschbar unter **Hör-Statistik**);
 - Favoriten und Änderungen an Playlists, wenn du sie in Purebit setzt;
 - Gerätename/-typ, App-Name und -Version sowie die Geräte-ID.
 
