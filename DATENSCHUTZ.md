@@ -29,7 +29,7 @@ Purebit speichert in seinem privaten App-Speicher:
 - eine zufällige **Geräte-ID**, damit der Jellyfin-Server das Gerät wiedererkennt;
 - Einstellungen und Ansicht: gewählter Reiter, Sortierung, Filter, letzte Suche, geöffneter Ordner,
   Anzeigegröße, USB-DAC- und Lautstärke-Einstellungen;
-- die aktuelle **Warteschlange** mit ihrer Reihenfolge, Server-Adresse und Namen des Benutzers, dem sie gehört (damit die Musik nach einem Neustart weiterlaufen kann, aber nicht bei einem anderen Benutzer). Sie bleibt auch nach dem Abmelden, bis jemand neue Musik startet;
+- die aktuelle **Warteschlange** mit ihrer Reihenfolge, Wiederholen, Radio, Einschlaf-Timer, wie lange das laufende Lied schon gehört ist, Server-Adresse und Namen des Benutzers, dem sie gehört (damit die Musik nach einem Neustart weiterlaufen kann, aber nicht bei einem anderen Benutzer). Sie bleibt auch nach dem Abmelden, bis jemand neue Musik startet;
 - wenn du sie einrichtest: Adresse, Benutzer und **Passwort deiner Musik-Freigabe** (das Passwort verschlüsselt mit einem
   Schlüssel, der das Gerät nicht verlässt);
 - nur bei „Klang lernen“: je Lied einen kleinen Zahlenwert, der den Klang beschreibt. Er wird auf dem Gerät berechnet und
@@ -54,6 +54,8 @@ Purebit verbindet sich nur mit dem Jellyfin-Server, dessen Adresse du einträgst
   „Zuletzt gehört“ und als gespielt;
 - **was Purebit beim Hören lernt**: Interpret, Titel, Genre und wie oft du ein Lied gehört, gesucht oder weitergeschaltet hast. Es wird in deinem
   Jellyfin-Konto gespeichert, damit alle deine Geräte es kennen (abschaltbar und löschbar unter **Hör-Statistik**);
+- wenn du die Musik eines anderen Purebit-Geräts steuerst oder sie dorthin schickst: Warteschlange, laufendes Lied, wie lange es schon gehört
+  und ob es gesucht wurde, Wiederholen, Radio und Einschlaf-Timer. Der Server reicht das an deine anderen Geräte weiter;
 - Favoriten und Änderungen an Playlists, wenn du sie in Purebit setzt, und welche Lieder ihr ♥ durch ein Album oder eine Playlist bekamen;
 - Gerätename/-typ, App-Name und -Version sowie die Geräte-ID.
 
