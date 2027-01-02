@@ -138,8 +138,10 @@ Beide Geräte müssen mit **demselben Jellyfin-Konto** angemeldet sein und Pureb
 - Auf dem anderen Gerät erscheint unten ein Balken: „*Lied* läuft auf *Gerät*“. **Steuern** antippen.
 - Dann gilt alles für das andere Gerät: Pause, Weiter, Suchleiste, Zufall, Wiederholen, Lautstärke, Warteschlange, Einschlaf-Timer. Auch ein neues Lied antippen spielt dort.
 - **Herz** und **Zu Playlist hinzufügen** gehen für das laufende Lied wie gewohnt; Liedtext und Signalweg siehst du auch.
+- **Lautstärke:** Auf Handys und Tablets ändert sich die normale Lautstärke des Geräts, wie mit seinen Tasten. Auf dem Fire TV wird Purebit selbst leiser;
+  der große Player zeigt das dort an, mit einem Knopf für **100 %**. Startest du am Fire TV selbst neue Musik, spielt sie wieder mit 100 %.
 - **Hierher holen** = die Musik geht auf diesem Gerät an derselben Stelle weiter. **Nicht mehr steuern** / **Beenden** = sie läuft dort einfach weiter.
-- Andersherum: im großen Player auf das **Cast-Symbol** tippen und ein Gerät wählen, dann spielt die Musik dort weiter.
+- Andersherum: im großen Player auf das **Cast-Symbol** tippen und ein Gerät wählen, dann spielt die Musik dort weiter, in derselben Reihenfolge.
 - Ältere Purebit-Versionen und andere Jellyfin-Apps gehen auch, aber ohne Warteschlange, Zufall und Wiederholen.
 - Nicht gewünscht? **Einstellungen › Von anderen Geräten steuern lassen** ausschalten. Andere Jellyfin-Benutzer können deine Geräte nicht steuern, außer der Verwalter des Servers.
 
@@ -147,11 +149,11 @@ Beide Geräte müssen mit **demselben Jellyfin-Konto** angemeldet sein und Pureb
 
 - **Dein Mix für heute** (Start): 50 Lieder aus deinen Hörgewohnheiten, jeden Tag andere. **Liste** zeigt alle, dort kannst du sie als Playlist speichern.
 - **Purebit lernt beim Hören:** In den ersten 30 Sekunden weitergeschaltet = weniger interessant. Über 2 Minuten gehört (bei kurzen Liedern das meiste davon) = interessant.
-  Ein Lied, das du **gesucht** und dann gehört hast, zählt dreifach und bleibt viel länger interessant. Alles andere verblasst langsam über Monate.
+  Ein Lied, das du **gesucht** und dann gehört hast, zählt dreifach und bleibt viel länger interessant. Gesucht heißt: aus den Treffern gestartet, auch über ein Album oder einen Interpreten aus den Treffern. Alles andere verblasst langsam über Monate.
   Einmal weiterschalten zählt nur wenig, schnelles Durchschalten beim Suchen gar nicht. Dein Mix nimmt mehr von dem, was du magst.
   Mehrmals weitergeschaltete Lieder kommen eine Zeit lang weder im Mix noch im Radio. Die Bibliothek bleibt unverändert.
 - **Hör-Statistik** (Start): Stunden, Lieder und Interpreten für 30 Tage, ein Jahr (mit Rückblick) oder alles. Ganz unten steht, **was Purebit gelernt hat**.
-  Dort kannst du das Lernen ausschalten oder alles vergessen lassen. Es gilt für alle Geräte mit demselben Jellyfin-Konto.
+  Dort kannst du das Lernen ausschalten oder alles vergessen lassen. Gespeichert ist es in deinem Jellyfin-Konto: Es gilt für alle deine Geräte und ist nach einer Neuinstallation wieder da. Jeder Benutzer hat sein eigenes.
   Monate und Jahre brauchen das Jellyfin-Plugin **„Playback Reporting“** und ein Administrator-Konto, sonst zeigt Purebit die Abspielzahlen von Jellyfin.
 - **Interpret öffnen:** Foto, Text und ähnliche Interpreten aus deiner Bibliothek, soweit Jellyfin sie kennt. Im Bildschirmschoner des Fire TV wechselt das Foto mit dem Cover.
 
@@ -162,6 +164,7 @@ und findet danach Lieder, die ähnlich klingen. Vorher und zum Auffüllen nimmt 
 
 - Das geht nur im WLAN und dauert bei großen Bibliotheken lange: rund 2.000 Lieder pro Stunde, je nach Gerät. Pause geht jederzeit.
 - Ab ungefähr 300 gelernten Liedern wird der Klang benutzt. Es wird mit jedem Lied besser.
+- Konnten Lieder nicht angehört werden, steht dort, wie viele. **Alle neu anhören** oder **Auswählen** versucht es noch einmal; ohne Tipp bleibt es, wie es ist.
 - Ist die Musik-Freigabe eingerichtet, liegt das Ergebnis dort als kleine Datei und gilt für alle deine Geräte.
 - Wer das Jellyfin-Plugin „AudioMuse AI“ hat, braucht das nicht. Purebit nimmt dann dessen Analyse.
 
@@ -172,6 +175,7 @@ und findet danach Lieder, die ähnlich klingen. Vorher und zum Auffüllen nimmt 
 - **Freigabe einrichten** (nur zum Ändern nötig): Einstellungen › **Musik-Freigabe (SMB)**, z. B. `192.168.1.10/Musik`,
   dazu Benutzer und Passwort mit Schreibrecht. Geht mit Unraid, CasaOS, Synology, Windows und jedem Samba.
 - **Umbenennen** ändert Dateiname und Tags. **Rückgängig** steht unter **Erledigt**.
+  Kommt „Datei nicht gefunden, Bibliothek aktualisieren“, wurde die Datei verschoben oder umbenannt: Bibliothek in Jellyfin aktualisieren, dann in Purebit oben auf ⟳ tippen.
 - **Doppelt** zeigt gleiche Lieder in mehreren Dateien, die beste Qualität zuerst. Die anderen kommen in den Ordner
   „Purebit aussortiert“ auf der Freigabe. Gelöscht wird nichts, unter **Aussortiert** holst du sie zurück.
 
