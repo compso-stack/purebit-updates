@@ -88,6 +88,7 @@ Weiter mit 2.4. Ohne Handy geht es so:
   Der eigene Bildschirmschoner von Fire TV kommt nur, wenn Purebit nicht im Vordergrund ist; die Musik läuft auch dann weiter.
 - Anderer Server oder Benutzer: Abmelden-Symbol oben rechts › **Server oder Benutzer wechseln**. Mit **Zurück** bleibst du angemeldet.
   Die Warteschlange gehört dem Benutzer: Ein anderer beginnt leer. Meldest du dich wieder an, ist deine noch da, solange inzwischen niemand anders auf dem Gerät Musik gestartet hat.
+  Auch nach einem Neustart der App geht es an derselben Stelle weiter, bei Zufall in derselben Reihenfolge.
 - Anmelden am besten mit **Quick Connect** (siehe unten) – dann muss man kein Passwort eintippen.
 
 > Nach einem Update öffnet sich Purebit von selbst wieder, wenn es das darf. Am Fire TV geht diese Erlaubnis
