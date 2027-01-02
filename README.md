@@ -87,6 +87,7 @@ Weiter mit 2.4. Ohne Handy geht es so:
   **Rechts** springt zum nächsten Lied, auch Pause, Lautstärke und Stumm lassen ihn an. Jede andere Taste beendet ihn. Abschalten: **Einstellungen › Cover als Bildschirmschoner**, dann bleibt das normale Bild stehen.
   Der eigene Bildschirmschoner von Fire TV kommt nur, wenn Purebit nicht im Vordergrund ist; die Musik läuft auch dann weiter.
 - Anderer Server oder Benutzer: Abmelden-Symbol oben rechts › **Server oder Benutzer wechseln**. Mit **Zurück** bleibst du angemeldet.
+  Die Warteschlange gehört dem Benutzer: Ein anderer beginnt leer. Meldest du dich wieder an, ist deine noch da, solange inzwischen niemand anders auf dem Gerät Musik gestartet hat.
 - Anmelden am besten mit **Quick Connect** (siehe unten) – dann muss man kein Passwort eintippen.
 
 > Nach einem Update öffnet sich Purebit von selbst wieder, wenn es das darf. Am Fire TV geht diese Erlaubnis
@@ -138,8 +139,8 @@ Beide Geräte müssen mit **demselben Jellyfin-Konto** angemeldet sein und Pureb
 - Auf dem anderen Gerät erscheint unten ein Balken: „*Lied* läuft auf *Gerät*“. **Steuern** antippen.
 - Dann gilt alles für das andere Gerät: Pause, Weiter, Suchleiste, Zufall, Wiederholen, Lautstärke, Warteschlange, Einschlaf-Timer. Auch ein neues Lied antippen spielt dort.
 - **Herz** und **Zu Playlist hinzufügen** gehen für das laufende Lied wie gewohnt; Liedtext und Signalweg siehst du auch.
-- **Lautstärke:** Auf Handys und Tablets ändert sich die normale Lautstärke des Geräts, wie mit seinen Tasten. Auf dem Fire TV wird Purebit selbst leiser;
-  der große Player zeigt das dort an, mit einem Knopf für **100 %**. Startest du am Fire TV selbst neue Musik, spielt sie wieder mit 100 %.
+- **Lautstärke:** Auf Handys und Tablets ändert sich die normale Lautstärke des Geräts, wie mit seinen Tasten. Der Fire TV spielt immer mit 100 %;
+  lauter und leiser geht dort nur am Verstärker oder Fernseher, mit deren Fernbedienung oder der des Fire TV.
 - **Hierher holen** = die Musik geht auf diesem Gerät an derselben Stelle weiter. **Nicht mehr steuern** / **Beenden** = sie läuft dort einfach weiter.
 - Andersherum: im großen Player auf das **Cast-Symbol** tippen und ein Gerät wählen, dann spielt die Musik dort weiter, in derselben Reihenfolge.
 - Ältere Purebit-Versionen und andere Jellyfin-Apps gehen auch, aber ohne Warteschlange, Zufall und Wiederholen.
@@ -279,6 +280,7 @@ feste Ausgangslautstärke, und höchstens die Abtastrate, die der Verstärker an
 - Das Handy muss im WLAN bleiben, es gibt die nächsten Lieder weiter.
 - **Server-Adresse:** Purebit sucht deinen Jellyfin im WLAN und gibt dem Gerät diese Adresse, auch wenn du über ein VPN (z. B. Tailscale) angemeldet bist.
   Steht der Server **in einem anderen Haus**, reicht dein Handy die Originaldatei unverändert an das Gerät weiter. Das VPN muss dann anbleiben.
+- Purebit ändert die Lautstärke des Geräts nur, wenn du sie verstellst, nie von selbst.
 - **Lautstärke-Grenze:** Lauter als „Höchstens …“ unter dem Regler stellt Purebit das Gerät nicht, auch nicht aus Versehen. **Ändern** geht mit einem Tipp darauf.
 - **Yamaha mit MusicCast:** Purebit zeigt die echte Lautstärke in dB und im Signalweg, was der Verstärker am Klang ändert.
   **Pure Direct** schaltet es erst ein, wenn du die Rückfrage bestätigst. Holst du die Musik zurück, fragt Purebit, ob der vorherige Eingang (z. B. AV5) wieder eingestellt werden soll.
