@@ -88,7 +88,7 @@ Weiter mit 2.4. Ohne Handy geht es so:
   Der eigene Bildschirmschoner von Fire TV kommt nur, wenn Purebit nicht im Vordergrund ist; die Musik läuft auch dann weiter.
 - Anderer Server oder Benutzer: Abmelden-Symbol oben rechts › **Server oder Benutzer wechseln**. Mit **Zurück** bleibst du angemeldet.
   Die Warteschlange gehört dem Benutzer: Ein anderer beginnt leer. Meldest du dich wieder an, ist deine noch da, solange inzwischen niemand anders auf dem Gerät Musik gestartet hat.
-  Auch nach einem Neustart der App geht es an derselben Stelle weiter, bei Zufall in derselben Reihenfolge.
+  Auch nach einem Neustart der App geht es an derselben Stelle weiter, bei Zufall in derselben Reihenfolge. Wiederholen, ein laufendes Radio und ein noch nicht abgelaufener Einschlaf-Timer bleiben an.
 - Anmelden am besten mit **Quick Connect** (siehe unten) – dann muss man kein Passwort eintippen.
 
 > Nach einem Update öffnet sich Purebit von selbst wieder, wenn es das darf. Am Fire TV geht diese Erlaubnis
@@ -139,6 +139,7 @@ Beide Geräte müssen mit **demselben Jellyfin-Konto** angemeldet sein und Pureb
 
 - Auf dem anderen Gerät erscheint unten ein Balken: „*Lied* läuft auf *Gerät*“. **Steuern** antippen.
 - Dann gilt alles für das andere Gerät: Pause, Weiter, Suchleiste, Zufall, Wiederholen, Lautstärke, Warteschlange, Einschlaf-Timer. Auch ein neues Lied antippen spielt dort.
+- Schickst du Musik auf ein anderes Gerät mit Purebit oder holst sie zurück, kommen Wiederholen, Radio und Einschlaf-Timer mit.
 - **Herz** und **Zu Playlist hinzufügen** gehen für das laufende Lied wie gewohnt; Liedtext und Signalweg siehst du auch.
 - **Lautstärke:** Auf Handys und Tablets ändert sich die normale Lautstärke des Geräts, wie mit seinen Tasten. Der Fire TV spielt immer mit 100 %;
   lauter und leiser geht dort nur am Verstärker oder Fernseher, mit deren Fernbedienung oder der des Fire TV.
@@ -151,6 +152,7 @@ Beide Geräte müssen mit **demselben Jellyfin-Konto** angemeldet sein und Pureb
 
 - **Dein Mix für heute** (Start): 50 Lieder aus deinen Hörgewohnheiten, jeden Tag andere. **Liste** zeigt alle, dort kannst du sie als Playlist speichern.
 - **Purebit lernt beim Hören:** In den ersten 30 Sekunden weitergeschaltet = weniger interessant. Über 2 Minuten gehört (bei kurzen Liedern das meiste davon) = interessant.
+  Wechselt ein Lied mittendrin zum Verstärker oder auf ein anderes Gerät mit Purebit, zählt es trotzdem nur einmal.
   Ein Lied, das du **gesucht** und dann gehört hast, zählt dreifach und bleibt viel länger interessant. Gesucht heißt: aus den Treffern gestartet, auch über ein Album oder einen Interpreten aus den Treffern. Alles andere verblasst langsam über Monate.
   Einmal weiterschalten zählt nur wenig, schnelles Durchschalten beim Suchen gar nicht. Dein Mix nimmt mehr von dem, was du magst.
   Was du mit **♥** magst, bleibt immer interessant: Weiterschalten hat darauf keinen Einfluss. Ein Like für ein **Album** oder eine **Playlist** gibt allen Liedern darin ein ♥.
