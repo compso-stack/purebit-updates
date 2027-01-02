@@ -54,7 +54,7 @@ Purebit verbindet sich nur mit dem Jellyfin-Server, dessen Adresse du einträgst
   „Zuletzt gehört“ und als gespielt;
 - **was Purebit beim Hören lernt**: Interpret, Titel, Genre und wie oft du ein Lied gehört, gesucht oder weitergeschaltet hast. Es wird in deinem
   Jellyfin-Konto gespeichert, damit alle deine Geräte es kennen (abschaltbar und löschbar unter **Hör-Statistik**);
-- Favoriten und Änderungen an Playlists, wenn du sie in Purebit setzt;
+- Favoriten und Änderungen an Playlists, wenn du sie in Purebit setzt, und welche Lieder ihr ♥ durch ein Album oder eine Playlist bekamen;
 - Gerätename/-typ, App-Name und -Version sowie die Geräte-ID.
 
 Bei **„Abspielen auf …“** sucht Purebit im WLAN nach Musikgeräten (DLNA). Wählst du eins aus, bekommt es Titel, Interpret, Album,
