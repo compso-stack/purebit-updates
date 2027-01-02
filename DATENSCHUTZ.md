@@ -29,7 +29,7 @@ Purebit speichert in seinem privaten App-Speicher:
 - eine zufällige **Geräte-ID**, damit der Jellyfin-Server das Gerät wiedererkennt;
 - Einstellungen und Ansicht: gewählter Reiter, Sortierung, Filter, letzte Suche, geöffneter Ordner,
   Anzeigegröße, USB-DAC- und Lautstärke-Einstellungen;
-- die aktuelle **Warteschlange** mit Server-Adresse und Namen des Benutzers, dem sie gehört (damit die Musik nach einem Neustart weiterlaufen kann, aber nicht bei einem anderen Benutzer). Sie bleibt auch nach dem Abmelden, bis jemand neue Musik startet;
+- die aktuelle **Warteschlange** mit ihrer Reihenfolge, Server-Adresse und Namen des Benutzers, dem sie gehört (damit die Musik nach einem Neustart weiterlaufen kann, aber nicht bei einem anderen Benutzer). Sie bleibt auch nach dem Abmelden, bis jemand neue Musik startet;
 - wenn du sie einrichtest: Adresse, Benutzer und **Passwort deiner Musik-Freigabe** (das Passwort verschlüsselt mit einem
   Schlüssel, der das Gerät nicht verlässt);
 - nur bei „Klang lernen“: je Lied einen kleinen Zahlenwert, der den Klang beschreibt. Er wird auf dem Gerät berechnet und
