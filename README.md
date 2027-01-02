@@ -151,7 +151,9 @@ Beide Geräte müssen mit **demselben Jellyfin-Konto** angemeldet sein und Pureb
 - **Purebit lernt beim Hören:** In den ersten 30 Sekunden weitergeschaltet = weniger interessant. Über 2 Minuten gehört (bei kurzen Liedern das meiste davon) = interessant.
   Ein Lied, das du **gesucht** und dann gehört hast, zählt dreifach und bleibt viel länger interessant. Gesucht heißt: aus den Treffern gestartet, auch über ein Album oder einen Interpreten aus den Treffern. Alles andere verblasst langsam über Monate.
   Einmal weiterschalten zählt nur wenig, schnelles Durchschalten beim Suchen gar nicht. Dein Mix nimmt mehr von dem, was du magst.
-  Mehrmals weitergeschaltete Lieder kommen eine Zeit lang weder im Mix noch im Radio. Die Bibliothek bleibt unverändert.
+  Was du mit **♥** magst, bleibt immer interessant: Weiterschalten hat darauf keinen Einfluss. Ein Like für ein **Album** oder eine **Playlist** gibt allen Liedern darin ein ♥.
+  Nimmst du es zurück, verschwinden nur diese ♥; die du einzeln vergeben hast, bleiben.
+  Andere mehrmals weitergeschaltete Lieder kommen eine Zeit lang weder im Mix noch im Radio. Die Bibliothek bleibt unverändert.
 - **Hör-Statistik** (Start): Stunden, Lieder und Interpreten für 30 Tage, ein Jahr (mit Rückblick) oder alles. Ganz unten steht, **was Purebit gelernt hat**.
   Dort kannst du das Lernen ausschalten oder alles vergessen lassen. Gespeichert ist es in deinem Jellyfin-Konto: Es gilt für alle deine Geräte und ist nach einer Neuinstallation wieder da. Jeder Benutzer hat sein eigenes.
   Monate und Jahre brauchen das Jellyfin-Plugin **„Playback Reporting“** und ein Administrator-Konto, sonst zeigt Purebit die Abspielzahlen von Jellyfin.
@@ -166,7 +168,7 @@ und findet danach Lieder, die ähnlich klingen. Vorher und zum Auffüllen nimmt 
 - Ab ungefähr 300 gelernten Liedern wird der Klang benutzt. Es wird mit jedem Lied besser.
 - Konnten Lieder nicht angehört werden, steht dort, wie viele. **Alle neu anhören** oder **Auswählen** versucht es noch einmal; ohne Tipp bleibt es, wie es ist.
 - Ist die Musik-Freigabe eingerichtet, liegt das Ergebnis dort als kleine Datei und gilt für alle deine Geräte.
-- Wer das Jellyfin-Plugin „AudioMuse AI“ hat, braucht das nicht. Purebit nimmt dann dessen Analyse.
+- Hat dein Server AudioMuse, bietet Purebit „Klang lernen“ nicht an und nimmt dessen Analyse. Lief es schon, hört es auf; was schon gelernt ist, bleibt.
 
 ### Lieder prüfen, umbenennen und aufräumen
 
@@ -178,6 +180,7 @@ und findet danach Lieder, die ähnlich klingen. Vorher und zum Auffüllen nimmt 
   Kommt „Datei nicht gefunden, Bibliothek aktualisieren“, wurde die Datei verschoben oder umbenannt: Bibliothek in Jellyfin aktualisieren, dann in Purebit oben auf ⟳ tippen.
 - **Doppelt** zeigt gleiche Lieder in mehreren Dateien, die beste Qualität zuerst. Die anderen kommen in den Ordner
   „Purebit aussortiert“ auf der Freigabe. Gelöscht wird nichts, unter **Aussortiert** holst du sie zurück.
+  Ist eine Datei wahrscheinlich eine Live-Aufnahme und die andere nicht, steht das dabei, genauso bei einem **Remaster** neben einer anderen Fassung. Solche Lieder gelten nie als eindeutig: erst mit ▶ anhören, dann entscheiden.
 
 Mach vorher eine Sicherung deiner Musik, wenn du viele Lieder auf einmal änderst.
 
